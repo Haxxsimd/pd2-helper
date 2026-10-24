@@ -1,11 +1,11 @@
 # Bruks — HC Ladder Blizzard Sorceress
 
 Account lampinen91. Level 59, Nightmare. 0 deaths, ~8h36m played. Goal: survive Nightmare, then MF farm in Hell.
-Last updated: 2026-10-25 (from handoff). Level was 59 on 10-24; current level not confirmed. Gold 643k.
+Last updated: 2026-10-25 (from handoff). Level 65 (71% into it), screenshots 2026-10-25. Gold 861,728.
 
 ## Stats
-- Str 48, Dex 43, Vit 295, Eng 42. 0 unspent skill/stat points.
-- Life 924, mana 469 (screenshot 2026-10-25). Last full sheet 10-24: Str 48, Dex 43, Vit 295, Eng 42, life 858, mana 295.
+- Sheet 2026-10-25: Str 63, Dex 27, Vit 325, Eng 53. Life 947, mana 493, defense 364, attack rating 335. (10-24 sheet said Dex 43; the drop is unexplained.)
+- Blizzard damage 1087-1455 on the sheet. FCR/FHR lines not visible; FCR assumed 46 (neither rings nor gloves add any).
 - FCR 46% -> 37 breakpoint (10 frames, Sorceress Normal Spells). Next 63 (+17).
 - FHR 45% -> 42 breakpoint (Sorceress row). Next 60 (+15).
 - Future stat points: Vit. Str 48 is enough for gear.
@@ -15,7 +15,7 @@ Last updated: 2026-10-25 (from handoff). Level was 59 on 10-24; current level no
 | | Now | Cap | Note |
 |---|---|---|---|
 | Fire | 75 | 75 | other over-cap amount unknown |
-| Cold | ~62 (49 before belt) | 75 | **13 short** |
+| Cold | 77 | 77 (75 + 2 from Ghoul Clasp) | **fixed 2026-10-25** |
 | Lightning | 75 | 75 | +16 over cap from amulet, useful in Hell |
 | Poison | 75 | 75 | |
 
@@ -36,8 +36,9 @@ Last updated: 2026-10-25 (from handoff). Level was 59 on 10-24; current level no
 | Helm (alt) | 48% MF helm | stats unknown | safe farming only |
 | Amulet | Glacial Amulet | corrupted, cannot be modified | +3 cold skills (sorc), +16% lightning res, req lvl 46 |
 | Belt | Ghoul Clasp (rare sash) | rare | +84 life, +15 Str, cold res 13%, +2% max cold res, +29 def, 78% extra gold |
-| Rings (x2) | blue-stone rings, both equipped | tooltips not seen | recheck resists/FCR after these |
-| Gloves, boots | equipped | tooltips not seen | |
+| Ring | Raven Whorl (corrupted) | rare | +107 AR, +7 Str, +10 life, Replenish Life +8, LR 11%, FR 11%, PR 22%. Second ring tooltip not confirmed (same text seen twice) |
+| Gloves | Frostburn Gauntlets | unique | req Str 60. Adds 14-28 fire, 6-22 cold dmg, -10% enemy FR, -9% enemy CR, +26 def, +35% max mana |
+| Boots | green boots | tooltip not seen | |
 
 Rule: Lore for progression, MF helm for safe farming only.
 

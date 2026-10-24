@@ -3,7 +3,7 @@
 Last updated: 2026-10-25.
 
 ## Open items (priority order)
-1. **Cold resist**: 13 short of 75 in NM. Options: Smoke, rings with cold or all res, small charms with cold res, rare boots/gloves with res. Keep Ancients' Pledge.
+1. ~~Cold resist~~ **Solved 2026-10-25**: cold 77 (cap), all four resists capped. Smoke not needed, keep Stealth.
 2. **FCR**: +17 needed for the 63 breakpoint. Path: 2x 10% FCR rings, or ring + gloves/charms. Check both new ring tooltips first.
 3. **Merc life leech** before Hell.
 4. **Cold immunes**: merc deals physical damage only for now. Plan farm zones accordingly.
@@ -12,7 +12,7 @@ Last updated: 2026-10-25.
 7. Sell old Partizan Insight and the Conduit Large Charm.
 
 ## Upgrade decisions pending
-### Smoke (Nef + Lum in a 2os chest)
+### Smoke (Nef + Lum in a 2os chest) — DROPPED 2026-10-25, cold res is now capped; keep Stealth for the FCR breakpoint
 Stash has Nef, Lum and a 2os Ghost Armor (ilvl 43). PD2 Smoke (`data/RWChests.md`, After): +20% FHR, +75% ED, +280 def vs missile, +10 Energy, **All Res +[30-50]**, -1 light radius, level 6 Weaken (18 charges).
 - Gain: +30-50 all res (fixes the 13 cold gap, plus fire/poison headroom), +10 Energy.
 - Loss: replaces Stealth, so **-20% FCR** (46 -> 26, falls from the 37 breakpoint to the 20 breakpoint, 10 -> 11 frames) and -10% FRW.
