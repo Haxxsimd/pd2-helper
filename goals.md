@@ -25,29 +25,5 @@ Cold res 40%, 20% FRW. Greaves Str requirement is probably too high for Str 48. 
 Keep Stealth and solve cold res with rings/charms/boots instead.
 
 ## Stash
-Source: `pd2-stash-lampinen91-2026-10-24.json` / `(1).csv`, account lampinen91 (confirmed as Bruks).
-The handoff mentions a `stash/` folder; the exports are in the project root.
-
-### Runes and gems
-- Runes: El 1, Eld 1, Tir 2, Nef 5, Eth 5, Ith 1, Tal 3, Ral 4, Ort 6, Thul 5, Amn 2, Sol 2, Dol 2, Hel 1, Lum 1
-- Gems: Flawless Diamond 4, Amethyst 8, Sapphire 5, Emerald 8, Ruby 5, Skull 1; Perfect Topaz 1, Diamond 2, Sapphire 1
-
-### Caster-relevant items
-- Arcanna's set: Flesh (Light Plate, 10% FCR), Deathwand (War Staff, +1 Sorc skills, 10% FCR)
-- Jared's Stone (orb): +2 Ice Bolt, +3 Shiver Armor, +2 Blizzard, +20 Life
-- Swirling Crystal (superior orb, 3os): +3 Fire Bolt, +1 Telekinesis, +33 Life
-- Sigon's set: Gage, Wrap x2, Sabot. Angelic Halo ring
-- Mnemonic Circlet of Sorcery (magic, +15 Energy)
-- Rare Buckler: +75 Life, 14% PDR, 16% fire/poison res
-- Rare Light Belt: 17% FHR, 27% light res, 19% fire res
-- Rare Full Helm: All Res +14%
-- Rare Demonhide Boots: 10% FRW, 16% MF
-
-### Runeword bases (unsocketed or open)
-- 3os: Serpentskin Armor, Light Plate (ilvl 37), Death Mask (ilvl 65), Matriarchal Bow
-- 2os: Ghost Armor (ilvl 43), Grand Scepter, Club, Circlet
-- 4os: Akaran Targe (ilvl 42, All Res +10%), Long Bow, Ogre Axe, Bill
-- 0os: Ghost Armor (ilvl 35), Lance (eth)
-
-### Not for a sorc
-Javelins, claws, daggers, Rogue's Bow, Swiftwind Needle, Culwen's Point, Swordback Hold, Hotspur, Cathan's Mesh, Hsarus' Iron Heel. Full list in the CSV.
+Lives in `stash.md` (generated from the newest PD2 Trader export by `scripts/import-stash.ps1`, refreshed by `/update`). Archived exports are in `stash/`.
+Key facts for the open items: Nef + Lum + 2os Ghost Armor for Smoke, Sigon's Sabot (cold res 40%), Akaran Targe 4os, Death Mask 3os.

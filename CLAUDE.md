@@ -22,16 +22,18 @@ Project Diablo 2 assistant for one player. Character: **Bruks**, HC ladder Blizz
 
 ## Keeping state current
 - When I report a change (new item, level up, respec, merc swap), update `character.md` and `goals.md` and commit. `/update` does this.
-- Commit message format: `char: <what changed>`.
+- Stash: read `stash.md` for what is owned; never edit it by hand. A fresh PD2 Trader export (hardcore, ladder) dropped in this folder or Downloads is imported by `/update stash`.
+- Commit message format: `char: <what changed>` or `stash: <date> <n> changes`.
 
 ## Session rule
 Keep conversations short. When one gets long, update `character.md`, then write a dated handoff to `handoffs/YYYY-MM-DD-<topic>.md` (`/handoff`) so the next session can continue. At the start of a session, read `character.md`, `goals.md` and the newest file in `handoffs/`.
 
 ## Layout
 - `character.md`, `goals.md` — state
+- `stash.md` — generated stash summary (do not edit); `stash/` — archived PD2 Trader exports
 - `data/` — PD2 reference (markdown)
 - `raw/` — saved wiki HTML
-- `scripts/html2md.ps1` — HTML to markdown converter
+- `scripts/html2md.ps1` — HTML to markdown converter; `scripts/import-stash.ps1` — stash export importer
 - `filter/` — loot filter files
 - `handoffs/` — dated session handoffs
 - `.claude/commands/` — slash commands: `/status` `/gear` `/update` `/farm` `/rune` `/filter` `/handoff`
