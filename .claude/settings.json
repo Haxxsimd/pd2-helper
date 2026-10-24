@@ -14,5 +14,20 @@
       "PowerShell(git reset --hard*)",
       "PowerShell(git clean*)"
     ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "$d = if ($env:CLAUDE_PROJECT_DIR) { $env:CLAUDE_PROJECT_DIR } else { (Get-Location).Path }; & pwsh -NoProfile -File (Join-Path $d \"scripts/import-stash.ps1\"); exit 0",
+            "timeout": 30,
+            "statusMessage": "Importing newest PD2 stash export..."
+          }
+        ]
+      }
+    ]
   }
 }
