@@ -1,14 +1,15 @@
 # Goals
 
-Last updated: 2026-10-24.
+Last updated: 2026-10-25.
 
 ## Open items (priority order)
 1. **Cold resist**: 13 short of 75 in NM. Options: Smoke, rings with cold or all res, small charms with cold res, rare boots/gloves with res. Keep Ancients' Pledge.
-2. **FCR**: +17 needed for the 63 breakpoint. Path: 2x 10% FCR rings, or ring + gloves/charms. Check the new ring tooltip first.
+2. **FCR**: +17 needed for the 63 breakpoint. Path: 2x 10% FCR rings, or ring + gloves/charms. Check both new ring tooltips first.
 3. **Merc life leech** before Hell.
 4. **Cold immunes**: merc deals physical damage only for now. Plan farm zones accordingly.
 5. Mana: mostly handled by the merc's Insight (Meditation). Low priority.
-6. **Still need tooltips for**: new ring, current rings, gloves, boots, helm.
+6. **Still need tooltips for**: both rings, gloves, boots, helm. Recheck cold res after the rings.
+7. Sell old Partizan Insight and the Conduit Large Charm.
 
 ## Upgrade decisions pending
 ### Smoke (Nef + Lum in a 2os chest)

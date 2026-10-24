@@ -1,11 +1,11 @@
 # Bruks — HC Ladder Blizzard Sorceress
 
 Account lampinen91. Level 59, Nightmare. 0 deaths, ~8h36m played. Goal: survive Nightmare, then MF farm in Hell.
-Last updated: 2026-10-24 (from handoff.md).
+Last updated: 2026-10-25 (from handoff). Level was 59 on 10-24; current level not confirmed. Gold 643k.
 
 ## Stats
 - Str 48, Dex 43, Vit 295, Eng 42. 0 unspent skill/stat points.
-- Life 858 (with Ghoul Clasp), mana 295.
+- Life 924, mana 469 (screenshot 2026-10-25). Last full sheet 10-24: Str 48, Dex 43, Vit 295, Eng 42, life 858, mana 295.
 - FCR 46% -> 37 breakpoint (10 frames, Sorceress Normal Spells). Next 63 (+17).
 - FHR 45% -> 42 breakpoint (Sorceress row). Next 60 (+15).
 - Future stat points: Vit. Str 48 is enough for gear.
@@ -36,21 +36,22 @@ Last updated: 2026-10-24 (from handoff.md).
 | Helm (alt) | 48% MF helm | stats unknown | safe farming only |
 | Amulet | Glacial Amulet | corrupted, cannot be modified | +3 cold skills (sorc), +16% lightning res, req lvl 46 |
 | Belt | Ghoul Clasp (rare sash) | rare | +84 life, +15 Str, cold res 13%, +2% max cold res, +29 def, 78% extra gold |
-| Ring | new ring now usable | tooltip not seen | likely the blue-stone ring in inventory |
-| Rings, gloves, boots | | tooltips not seen | |
+| Rings (x2) | blue-stone rings, both equipped | tooltips not seen | recheck resists/FCR after these |
+| Gloves, boots | equipped | tooltips not seen | |
 
 Rule: Lore for progression, MF helm for safe farming only.
 
-## Mercenary: Ahsab (Act 2, level 59)
+## Mercenary: Waheed (Act 2, level 64; earlier notes said Ahsab)
 - Aura: Blessed Aim (player believes). Offense-only, no help vs cold immunes.
-- Life 1030, Str 188, Dex 135, damage 688-1319, defense 958, resists all 75 (capped, NM).
+- Life 1195, Str 216, Dex 141, damage 593-2248, defense 1248, resists all 75 (capped, NM).
 | Slot | Item | Key stats |
 |---|---|---|
-| Weapon | Insight partizan (Ral Tir Tal Sol), runeword | Meditation lvl 14, 35% FCR, 202% ED, 22% crit, +13 all attrs, +2 mana/kill, 23% MF |
+| Weapon | Insight Ogre Axe (Ral Tir Tal Sol), runeword, new 10-25 | 2H 115-552, req Str 195/Dex 75/lvl 45. Meditation lvl 13, 35% FCR, 205% ED, +9 min dmg, melee splash, 199% AR, 5-30 fire, 75 poison/5s, 19% crit, +12 all attrs, +2 mana/kill, 23% MF. Avg dmg ~1000 -> ~1420 (part of it is merc levels 59->64) |
 | Helm | The Face of Horror mask | +20 Str, all res +17, 50% hit causes flee, +50% dmg to undead, +25 def |
 | Armor | Cruel Mantle rare Breast Plate | +19 Energy, all res +10, 24% ED |
 | Gloves | Imp Fist rare gauntlets | +98 AR, 6% deadly strike, +2 Str, 6% light res, half freeze duration, 22% MF |
 | Boots | Tearhaunch greaves | all res +10, +20% FRW, +8 Str, +7 Dex, 80% ED |
+- Old Partizan Insight (Meditation 14, 202% ED, 22% crit) is spare: sell or trade.
 - Missing: life leech (main merc upgrade before Hell).
 - Later option: Might merc instead of Blessed Aim, for more damage vs cold immunes.
 
@@ -61,8 +62,13 @@ Rule: Lore for progression, MF helm for safe farming only.
 - FBR: 0 / 7 / 15 / 27 / 48 / 86 / 200
 - The earlier "48 FCR" target came from the Necro/Paladin table. Ignore it.
 
+## Inventory / stash notes
+- Conduit Large Charm (+3% lightning skill dmg, req 42): useless for Blizzard, vendor or sell cheap.
+- Stash options: rare Buckler, Hotspur, Sigon's Wrap, Hsarus' Iron Heel, Demonhide Boots, flawless gems.
+
 ## Rules the player has corrected me on
 - Runeword items (Spirit, Stealth, Ancients' Pledge, Insight, Lore) have every socket filled. Never suggest gems or sockets in them.
 - Before suggesting a slot change, check what is in the slot and what is lost.
 - Check breakpoints against the sorc table, not other classes.
+- When comparing merc damage, account for merc level/stat changes, not only the weapon.
 - PD2 data only, never vanilla D2.
