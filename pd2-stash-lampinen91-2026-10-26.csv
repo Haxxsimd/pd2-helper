@@ -1,0 +1,92 @@
+﻿tab,x,y,name,baseName,baseCode,typeCode,quality,quantity,ilvl,ethereal,sockets,socketed,corrupted,corruptions,stats,unitHr,valueHr,confidence
+Currency,,,El,El,r01,,,2,,false,0,,false,,,0,0,fixed
+Currency,,,Eld,Eld,r02,,,2,,false,0,,false,,,0,0,fixed
+Currency,,,Tir,Tir,r03,,,4,,false,0,,false,,,0,0,fixed
+Currency,,,Nef,Nef,r04,,,8,,false,0,,false,,,0,0,fixed
+Currency,,,Eth,Eth,r05,,,9,,false,0,,false,,,0,0,fixed
+Currency,,,Ith,Ith,r06,,,4,,false,0,,false,,,0,0,fixed
+Currency,,,Tal,Tal,r07,,,3,,false,0,,false,,,0,0,fixed
+Currency,,,Ral,Ral,r08,,,4,,false,0,,false,,,0,0,fixed
+Currency,,,Ort,Ort,r09,,,5,,false,0,,false,,,0,0,fixed
+Currency,,,Thul,Thul,r10,,,2,,false,0,,false,,,0,0,fixed
+Currency,,,Amn,Amn,r11,,,1,,false,0,,false,,,0,0,fixed
+Currency,,,Sol,Sol,r12,,,3,,false,0,,false,,,0,0,fixed
+Currency,,,Dol,Dol,r14,,,3,,false,0,,false,,,0,0,fixed
+Currency,,,Hel,Hel,r15,,,3,,false,0,,false,,,0,0,fixed
+Currency,,,Io,Io,r16,,,1,,false,0,,false,,,0,0,fixed
+Currency,,,Lum,Lum,r17,,,1,,false,0,,false,,,0.005,0.01,fixed
+Currency,,,Flawless Topaz,Flawless Topaz,gly,,,3,,false,0,,false,,,,,none
+Currency,,,Flawless Diamond,Flawless Diamond,glw,,,6,,false,0,,false,,,,,none
+Currency,,,Flawless Amethyst,Flawless Amethyst,gzv,,,2,,false,0,,false,,,,,none
+Currency,,,Flawless Sapphire,Flawless Sapphire,glb,,,1,,false,0,,false,,,,,none
+Currency,,,Flawless Emerald,Flawless Emerald,glg,,,1,,false,0,,false,,,,,none
+Currency,,,Flawless Ruby,Flawless Ruby,glr,,,4,,false,0,,false,,,,,none
+Currency,,,Flawless Skull,Flawless Skull,skl,,,4,,false,0,,false,,,,,none
+Currency,,,Perfect Topaz,Perfect Topaz,gpy,,,2,,false,0,,false,,,,,none
+Currency,,,Perfect Diamond,Perfect Diamond,gpw,,,5,,false,0,,false,,,,,none
+Currency,,,Perfect Amethyst,Perfect Amethyst,gpv,,,2,,false,0,,false,,,,,none
+Currency,,,Perfect Sapphire,Perfect Sapphire,gpb,,,5,,false,0,,false,,,,,none
+Currency,,,Perfect Emerald,Perfect Emerald,gpg,,,5,,false,0,,false,,,,,none
+Currency,,,Perfect Ruby,Perfect Ruby,gpr,,,3,,false,0,,false,,,,,none
+Shared 5,2,0,Buckler,Buckler,buc,shie,Rare,1,60,false,0,,false,,57% Enhanced Defense | +75 to Life | Fire Resist 16% | Poison Resist 16% | Physical Damage Taken Reduced by 14%,,,none
+Shared 5,0,0,Dragon Shield,Dragon Shield,xit,shie,Normal,1,64,false,0,,false,,,,,none
+Shared 5,0,6,Partizan,Partizan,9pa,pole,Superior,1,64,false,3,,false,,Melee Attacks Deal Splash Damage | Increase Maximum Durability 25%,,,none
+Shared 5,0,10,Claws,Claws,clw,h2h,Normal,1,64,false,0,,false,,Melee Attacks Deal Splash Damage | +3 to Dragon Claw (Assassin Only) | +2 to Fade (Assassin Only),,,none
+Shared 5,1,10,Crystal Sword,Crystal Sword,crs,swor,Normal,1,64,false,4,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 5,2,2,Partizan,Partizan,9pa,pole,Normal,1,64,true,0,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 5,2,6,Dun Jewel of Carnage,Jewel,jew,jewl,Magic,1,64,false,0,,false,,+14 to Maximum Damage | 10% Damage Taken Gained as Mana when Hit,,,none
+Shared 5,2,7,Jewel of Bliss,Jewel,jew,jewl,Magic,1,64,false,0,,false,,+8 to Minimum Damage,,,none
+Shared 6,0,0,Hunter's Bow,Hunter's Bow,hbw,bow,Superior,1,5,false,0,,false,,+1 to Maximum Damage | 10% Bonus to Attack Rating,,,none
+Shared 6,0,5,Shimmering Targe of Energy,Targe,pa1,ashd,Magic,1,8,false,0,,false,,+2 to Energy | All Resistances +12%,,,none
+Shared 6,0,10,Short Sword,Short Sword,ssd,swor,Normal,1,5,false,2,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 6,1,7,Short Bow,Short Bow,sbw,bow,Normal,1,5,false,3,,false,,,,,none
+Shared 1,2,12,Claws,Claws,clw,h2h,Superior,1,57,false,0,,false,,Melee Attacks Deal Splash Damage | +11% Enhanced Damage | +3 to Tiger Strike (Assassin Only) | Increase Maximum Durability 19%,,,none
+Shared 1,8,0,Serpentskin Armor,Serpentskin Armor,xea,tors,Normal,1,41,false,3,,false,,,,,none
+Shared 1,0,0,Ghost Armor,Ghost Armor,xui,tors,Normal,1,35,false,0,,false,,,,,none
+Shared 1,3,12,Blade Talons,Blade Talons,btl,h2h,Normal,1,24,false,0,,false,,Melee Attacks Deal Splash Damage | +3 to Tiger Strike (Assassin Only),,,none
+Shared 1,4,12,Blade Talons,Blade Talons,btl,h2h,Superior,1,40,false,0,,false,,Melee Attacks Deal Splash Damage | 18% Bonus to Attack Rating | +1 to Chain Lightning Sentry (Assassin Only) | +2 to Dragon Flight (Assassin Only),,,none
+Shared 1,5,12,Kris,Kris,kri,knif,Normal,1,25,false,0,,false,,Melee Attacks Deal Splash Damage | 20% Chance of Deadly Strike | +3 to Claws of Thunder (Assassin Only),,,none
+Shared 1,6,12,Blade,Blade,bld,knif,Normal,1,25,false,0,,false,,Melee Attacks Deal Splash Damage | 20% Chance of Deadly Strike | +3 to Tiger Strike (Assassin Only) | +1 to Blade Sentinel (Assassin Only) | +2 to Fists of Fire (Assassin Only),,,none
+Shared 1,8,3,Long Bow,Long Bow,lbw,bow,Superior,1,37,false,4,,false,,+16% Enhanced Damage,,,none
+Shared 1,0,11,Partizan,Partizan,9pa,pole,Normal,1,36,false,0,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,7,11,Battle Scythe,Battle Scythe,9s8,sc9,Normal,1,64,false,0,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,9,12,Fascia,Fascia,9xf,h2h,Superior,1,64,false,0,,false,,Melee Attacks Deal Splash Damage | 16% Bonus to Attack Rating | +3 to Dragon Talon (Assassin Only) | +3 to Claws of Thunder (Assassin Only),,,none
+Shared 1,8,9,Circlet,Circlet,ci0,circ,Superior,1,38,false,2,,false,,Increase Maximum Durability 21%,,,none
+Shared 1,8,7,Falcon Mask,Falcon Mask,dr4,pelt,Normal,1,43,false,0,,false,,+2 to Werebear (Druid Only) | +3 to Summon Dire Wolf (Druid Only) | +1 to Rabies (Druid Only),,,none
+Shared 1,7,9,Bone Wand,Bone Wand,bwn,wand,Normal,1,24,false,0,,false,,+3 to Skeleton Mastery (Necromancer Only) | +3 to Clay Golem (Necromancer Only),,,none
+Shared 1,4,6,Matriarchal Bow,Matriarchal Bow,amb,abow,Normal,1,64,false,3,,false,,+1 to Bow and Crossbow Skills (Amazon Only),,,none
+Shared 1,2,6,Crystal Sword,Crystal Sword,crs,swor,Normal,1,64,false,4,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,6,5,Bill,Bill,9vo,pole,Normal,1,38,false,4,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,6,1,Lance,Lance,9p9,spea,Normal,1,61,true,0,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,2,0,Partizan,Partizan,9pa,pole,Normal,1,41,false,0,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,4,3,Dimensional Blade,Dimensional Blade,9cr,swor,Normal,1,40,false,4,,false,,Melee Attacks Deal Splash Damage,,,none
+Shared 1,0,6,Akaran Targe,Akaran Targe,pa6,ashd,Normal,1,42,false,4,,false,,All Resistances +10%,,,none
+Shared 1,0,3,Splint Mail,Splint Mail,spl,tors,Normal,1,20,false,2,,false,,,,,none
+Shared 1,4,10,Skull Cap,Skull Cap,skp,helm,Normal,1,8,false,2,,false,,,,,none
+Shared 2,0,3,Maiden Javelin of Frost,Maiden Javelin,am5,ajav,Magic,84,28,false,0,,false,,Melee Attacks Deal Splash Damage | +1 to Javelin and Spear Skills (Amazon Only) | Adds 1-2 Cold Damage,,,none
+Shared 2,3,2,Rogue's Bow,Composite Bow,cbw,bow,Unique,1,28,false,0,,false,,20% Increased Attack Speed | +119% Enhanced Damage | +60 to Attack Rating | 100% Damage to Undead | 30% Chance of Deadly Strike | +2 to Multiple Shot (Amazon Only) | All Resistances +10%,0.04,0.04,low
+Shared 2,0,6,Swordback Hold,Spiked Shield,spk,shie,Unique,1,28,false,0,,false,,20% Increased Chance of Blocking | 50% Chance of Open Wounds | +8 Open Wounds Damage Per Second | 46% Enhanced Defense | +10 Defense | Attacker Takes Damage of 30 | undefined,,,none
+Shared 2,0,0,Culwen's Point,War Sword,wsd,swor,Unique,1,44,false,0,,false,,Melee Attacks Deal Splash Damage | +1 to All Skills | 20% Increased Attack Speed | 20% Faster Hit Recovery | +121% Enhanced Damage | +104 to Attack Rating | Poison Length Reduced by 50%,0.02,0.02,low
+Shared 2,0,9,Swiftwind Needle,Sharp Arrows,aqv2,bowq,Unique,166,36,false,0,,false,,23% Faster Run/Walk | +12 to Minimum Damage | +14 to Maximum Damage | -29 to Monster Defense Per Hit | +34 to Dexterity | Cold Resist 50% | Lightning Resist -25%,0.05,8.3,ok
+Shared 2,0,12,Mage Slayer,Quhab,9ar,h2h,Unique,1,64,false,0,,false,,Melee Attacks Deal Splash Damage | +1 to Assassin Skills | 20% Faster Hit Recovery | +20% Enhanced Maximum Damage (Based on Character Level) | +10 to Minimum Damage | +25 to Maximum Damage | +2 to Dragon Flight (Assassin Only) | +14 to Strength | Physical Damage Taken Reduced by 15% | +6 to Light Radius,0.04,0.04,ok
+Shared 2,1,0,Milabrega's Rod,War Scepter,wsp,scep,Set,1,64,false,0,,false,,Melee Attacks Deal Splash Damage | +1 to Paladin Skills | +50% Enhanced Damage | Adds 35-55 Cold Damage | +2 to Light Radius,0.02,0.02,low
+Shared 2,1,9,Hellplague,Long Sword,lsd,swor,Unique,1,64,false,0,,false,,Melee Attacks Deal Splash Damage | +2 to Fire Skills | +71% Enhanced Damage | Adds 25-75 Fire Damage | Adds 28-56 Poison Damage over 6 Seconds | 5% Mana stolen per hit | 5% Life stolen per hit,0.03,0.03,low
+Shared 3,0,1,Demonhide Boots,Demonhide Boots,xlb,boot,Rare,1,39,false,0,,false,,10% Faster Run/Walk | Lightning Resist 5% | Fire Resist 9% | Poison Resist 7% | Half Freeze Duration | 16% Better Chance of Getting Magic Items,,,none
+Shared 3,4,0,Yew Wand,Yew Wand,ywn,wand,Rare,1,23,false,0,,false,,+1 to Summoning Skills (Necromancer Only) | +3 to Golem Mastery (Necromancer Only) | +3 to Strength | +3 to Dexterity | +5 to Energy | +28 to Mana | +5 to Mana after each Kill,,,none
+Shared 3,0,3,Rondel,Rondel,9di,knif,Rare,1,43,false,0,,false,,Melee Attacks Deal Splash Damage | +6 to Minimum Damage | +33% Enhanced Damage | +50 Poison Damage over 5 Seconds | 20% Chance of Deadly Strike | +3 to Fists of Fire (Assassin Only) | +2 to Claws of Thunder (Assassin Only) | +2 to Dragon Tail (Assassin Only),,,none
+Shared 3,2,0,Full Helm,Full Helm,fhl,helm,Rare,1,42,false,0,,false,,+34 to Attack Rating | +5 to Dexterity | All Resistances +14%,,,none
+Shared 3,0,0,Angel's Amulet of Health,Amulet,amu,amul,Magic,1,64,false,0,,false,,+1 to Sorceress Skills,,,none
+Shared 3,0,5,Light Belt,Light Belt,vbl,belt,Rare,1,25,false,0,,false,,12% Chance to cast level 4 Charged Bolt when struck | 17% Faster Hit Recovery | 50% Enhanced Defense | Lightning Resist 27% | Fire Resist 19%,,,none
+Shared 3,0,6,Ring,Ring,rin,ring,Rare,1,64,false,0,,true,+8 to Dexterity,+13 to Minimum Damage | +52 to Attack Rating | 5% Mana stolen per hit | +8 to Dexterity | +20 to Life | +48 to Mana | Lightning Resist 16%,,,none
+Shared 3,0,7,Amulet,Amulet,amu,amul,Rare,1,58,false,0,,false,,+1 to Cold Skills (Sorceress Only) | 6% Mana stolen per hit | +11 to Dexterity | Cold Resist 18% | Lightning Resist 18% | Fire Resist 18% | Poison Resist 36%,,,none
+Shared 4,3,0,Sigon's Wrap,Plated Belt,hbl,belt,Set,1,26,false,0,,false,,+20 to Life | Fire Resist 20%,0.01,0.01,low
+Shared 4,0,6,Immortal King's Will,Avenger Guard,ba5,phlm,Set,1,67,false,2,,false,,+2 to Warcries Skills (Barbarian Only) | +125 Defense | 43% Extra Gold from Monsters | 29% Better Chance of Getting Magic Items | +4 to Light Radius,0.03,0.03,ok
+Shared 4,0,2,Arcanna's Flesh,Light Plate,ltp,tors,Set,1,43,false,0,,false,,10% Faster Cast Rate | Physical Damage Taken Reduced by 5 | +2 to Light Radius,0.01,0.01,low
+Shared 4,3,2,Arcanna's Deathwand,War Staff,wst,staf,Set,1,26,false,0,,false,,Melee Attacks Deal Splash Damage | 15% Chance to cast level 2 Bone Spear on casting | +1 to Sorceress Skills | 10% Faster Cast Rate | +52% Enhanced Damage | 28% Chance of Deadly Strike,,,none
+Shared 4,3,8,Skull Cap of Dexterity,Skull Cap,skp,helm,Magic,1,5,false,0,,false,,+1 to Dexterity,,,none
+Shared 4,5,4,Light Plate,Light Plate,ltp,tors,Normal,1,37,false,3,,false,,,,,none
+Shared 4,0,8,Leather Armor,Leather Armor,lea,tors,Superior,1,5,false,2,,false,,12% Enhanced Defense,,,none
+Shared 4,0,0,Light Healing Potion,Light Healing Potion,hp2,hpot,,1,,false,0,,false,,,,,none
+Shared 4,0,1,Amulet,Amulet,amu,amul,Rare,1,79,false,0,,false,,+2 to Cold Skills (Sorceress Only) | +4 to Maximum Damage | Replenish Life +6 | Poison Resist 22% | +2 to Mana after each Kill,,,none
+Shared 4,0,11,Tiara,Tiara,ci2,circ,Rare,1,79,false,0,,false,,+2 to Cold Skills (Sorceress Only) | 10% Faster Cast Rate | 8% Life stolen per hit | All Resistances +17% | Physical Damage Taken Reduced by 8,,,none
+Shared 4,2,10,Spiked Shield,Spiked Shield,spk,shie,Rare,1,12,false,0,,false,,30% Enhanced Defense | +6 to Energy | +2 to Life | Magic Damage Taken Reduced by 1 | Attacker Takes Damage of 3,,,none
