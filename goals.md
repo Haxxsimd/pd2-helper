@@ -1,16 +1,16 @@
 # Goals
 
-Last updated: 2026-10-26. Reset after the first Bruks died; old goals are in git history.
+Last updated: 2026-10-26 (level 25). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
-1. **Skill points to Blizzard** from here (Blizzard 1, Ice Blast 15, Ice Bolt 5). Cold Mastery unlocks at 30.
-2. **Weapon tooltip needed.** Spirit (Tal Thul Ort Amn) in the stash's 4os Crystal Sword gives +1 all skills, 25-35% FCR, 25% FHR, req lvl 25. With FCR 40 now that would be about 65-75 if the current weapon gives no FCR, past the 63 breakpoint (+23 needed). Can't judge the swap until I see what the current weapon gives (stats, skills, FCR).
-3. **Rare Tiara** from the stash (+2 cold skills, 10% FCR, 8% life leech, all res +17%) vs the current helm: need the helm tooltip and the Tiara's required level.
-4. **Rare Amulet** from the stash (+2 cold skills, +4 max dmg, replenish life 6, poison res 22%) vs the current amulet: need the amulet tooltip.
-5. **Resists**: lightning 10, fire 39, poison 47 (cold capped). Fine in Normal, fix before Nightmare.
-6. **FHR**: 20 now, next 30 (+10).
-7. **Gear tooltips still missing**: weapon, helm, amulet, gloves, belt, ring(s), boots.
-8. **Merc**: not visible. Hire or record status.
+
+1. **Cold res 18**: dropped from capped after the weapon swap. Find the 57 gap (shield, rings, belt, amulet; stash Rare Tiara has all res +17, Rare Amulet 2 cold skills no res). Fix before Nightmare.
+2. **Skill points to Blizzard** (to 20), Cold Mastery unlocks at 30.
+3. **FCR**: 45 now, next breakpoint 63 (+18). Spirit gave 25, not the 35 I estimated, because the old weapon had about 20 FCR of its own. Rare Tiara (+10% FCR, +2 cold skills) helps.
+4. **Rare Tiara / Rare Amulet** from stash vs current helm/amulet: need tooltips of both equipped pieces and the Tiara's required level.
+5. **FHR**: 62, on the 60 breakpoint. Next is 86, not worth chasing.
+6. **Gear tooltips still missing**: helm, amulet, gloves, belt, ring(s), boots.
+7. **Merc**: top-left portrait is a party member, no merc seen. Hire or record status.
 
 ## Stash finds (2026-10-26 export)
 - Stealth is already made (Hard Leather Armor, equipped).
