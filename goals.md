@@ -3,9 +3,9 @@
 Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
-1. **Resists done**: level 71 sheet shows all four capped with big buffers (cold 120, lightning 129, fire 165, poison 138). Next: Hell Act 1.
+1. **Resists were capped at level 71** (cold 120, lightning 129, fire 165, poison 138). Re-check on a level 77 sheet.
 2. **Repair**: Tiara 12/25, Rite of Passage 10/12. Merc: Sigon's Wrap 14/24, Boneflesh 36/60, Insight Bill (72/100 earlier, current not seen).
-3. **Level 70, still Nightmare**: NM cows (64) is the farm spot. Per-zone NM immunities are not in `data/`.
+3. **Level 77, Hell cleared, Baal dead (player-reported)**: next is endgame farming. Candidates from `data/Zones.md` with zero cold-immune monster types at level 85: Mausoleum, Crypt, Stony Tomb 1, Maggot Lair 1-2, Swampy Pit 1-3, Ancient Tunnels, Sewers 2. Corrupted zones rotate every 15 min. See `handoffs/2026-10-27-hell-cleared-level77.md`.
 4. **Skill check**: confirm the cold skill at 13 is Cold Mastery. Blizzard 25 / Ice Blast 25 displayed (base 20 each), 0 points left. Teleport is not learned.
 5. **Still unseen**: gloves tooltip (golden, new), the round red offhand for the Eagle Gyre set, Stealth fate, merc gloves, merc helm sockets, merc Bill durability. FHR shows 70 (expected 62): +8 unexplained.
 

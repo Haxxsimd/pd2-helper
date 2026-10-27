@@ -1,7 +1,7 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (level 71 sheet, Smoke, Glacial Amulet, Eagle Gyre seen). HC ladder, still Nightmare.
+Last updated: 2026-10-27 (level 77 reported, Hell cleared, Baal killed; last verified sheet is level 71). HC ladder.
 
 ## Smoke made and equipped (screenshot, sheet not yet seen)
 - Smoke max roll all res +50. Expected from the sheet 2 numbers: cold ~120, lightning ~129, fire ~165, poison ~127 (Stealth poison 30 lost). FCR 85 to 65 (on 63), FHR 62 unchanged. Life showed 850 / 850 on this screenshot (was 839), unexplained.
@@ -10,6 +10,10 @@ Last updated: 2026-10-27 (level 71 sheet, Smoke, Glacial Amulet, Eagle Gyre seen
 
 ## Level 70 sheet 2 (later screenshot, gear change not reported)
 - Resists: fire 115, **cold 70 (-5)**, lightning 79, poison 107 (cap 75). Str 53, Dex 42, life 839, mana 420, defense 313, AR 255. Blizzard damage 1388-1913. Cold mastery 42%, pierce 21%. FCR 85, FHR 62 unchanged. Attacker takes 21 (was 4), open wounds 20%/+194, MF 30. Lightning went 61 to 79 and attacker-takes rose, so something was swapped; unknown what. Treat the gear table as possibly out of date.
+
+## Level 77, Hell finished, Baal killed (player-reported, no screenshots)
+- Level 77. Hell difficulty cleared and Baal killed, so corrupted zones now apply in Hell games (`data/Zones.md`).
+- Stats, resists, FCR/FHR, skills, gear and Ahsab at 77 are NOT seen. The level 71 section below is the last verified state. Ask for a fresh sheet before judging breakpoints or resists.
 
 ## Level 71 sheet (screenshots 2026-10-27, Nightmare, Rogue Encampment)
 - Level 71, XP 4.53% into the level. Str 53, Dex 36, Vit 335, Eng 45. Life 850, mana 443, stamina 544, defense 532, AR 225.
