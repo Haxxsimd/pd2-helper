@@ -3,11 +3,11 @@
 Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
-1. **Resist gaps: fixed by Smoke (all res +50, made 2026-10-27).** Confirm on a fresh sheet: cold/lightning/fire/poison, FCR 65 (63 BP), FHR 62 (60 BP), Dex.
+1. **Resists done**: level 71 sheet shows all four capped with big buffers (cold 120, lightning 129, fire 165, poison 138). Next: Hell Act 1.
 2. **Repair**: Tiara 12/25, Rite of Passage 10/12. Merc: Sigon's Wrap 14/24, Boneflesh 36/60, Insight Bill (72/100 earlier, current not seen).
 3. **Level 70, still Nightmare**: NM cows (64) is the farm spot. Per-zone NM immunities are not in `data/`.
 4. **Skill check**: confirm the cold skill at 13 is Cold Mastery. Blizzard 25 / Ice Blast 25 displayed (base 20 each), 0 points left. Teleport is not learned.
-5. **Still unseen**: Bruks' second weapon slot (II), Stealth tooltip (stats inferred from the earlier export). Merc gloves tooltip, merc helm sockets (2), merc Bill durability.
+5. **Still unseen**: gloves tooltip (golden, new), the round red offhand for the Eagle Gyre set, Stealth fate, merc gloves, merc helm sockets, merc Bill durability. FHR shows 70 (expected 62): +8 unexplained.
 
 ## Done 2026-10-27
 - Tiara + Dread Emblem swap done (both equipped). Gear tooltips for rings, gloves, belt, boots now seen.
