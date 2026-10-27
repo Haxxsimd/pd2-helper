@@ -1,7 +1,14 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (level 60 sheet reported as text, no screenshot; gear tooltips below are from level 59). HC ladder, farming NM cows.
+Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt, screenshots). HC ladder, still Nightmare.
+
+## Level 70 update (screenshots 2026-10-27)
+- Level 70, XP 28.59% into the level. Str 52, Dex 43, Vit 330, Eng 35. Life 839, mana 420, stamina 553, defense 297, AR 247.
+- Resists (sheet, cap 75): fire 108 (capped), **cold 71 (-4)**, **lightning 61 (-14)**, poison 122 (capped). Lightning dropped because Gale Lock (27 lightning res) was swapped out.
+- **FCR 85** (on 63, next 105, 20 short). **FHR 62** (on 60, next 86). Run/walk 30. Cold mastery 40%, cold pierce 20%. Life leech 15, mana leech 5, MF 6.
+- Belt now **Plague Chain** (rare Heavy Belt, ilvl 66, req Str 45 / lvl 41, dur 17/18): def 19, 12% level 4 Nova when struck, FCR 20, FHR 17, +184% ED, fire res 22, poison res 11. Replaced Gale Lock (FHR 17, lightning 27, fire 19). Net: +20 FCR, -27 lightning.
+- Blizzard damage and skill levels at 70 not seen.
 
 ## Level 60 update (player-reported sheet numbers, gear change not reported)
 - Level 60. Life 717, mana 390, Blizzard 1026-1412.
@@ -49,7 +56,7 @@ Curse res 0.
 | Ring 1 | **Grim Hold** rare Ring (corrupted, req lvl 50) | +13 min dmg, +52 AR, 5% mana leech, +8 Dex, +20 life, +48 mana, lightning res 16 |
 | Ring 2 | Ring of the Apprentice (magic) | FCR 10 |
 | Gloves | **Beast Hold** rare Heavy Gloves (ilvl 14) | def 8, +17% ED, +1 Dex, cold res 8, +1 light radius, repairs 1 dur / 33 s |
-| Belt | **Gale Lock** rare Light Belt (ilvl 25) | def 6, 12% chance level 4 Charged Bolt when struck, FHR 17, +50% ED, lightning res 27, fire res 19 |
+| Belt | **Plague Chain** rare Heavy Belt (ilvl 66, req lvl 41) | def 19, 12% level 4 Nova when struck, FCR 20, FHR 17, +184% ED, fire res 22, poison res 11. Dur 17/18. Replaced Gale Lock |
 | Boots | **Rite of Passage** (Disciple set, ethereal Demonhide Boots) | def 61, FRW 30, +25 defense, +25 max stamina, cannot be frozen. Dur 10/12. Only set piece worn |
 Repair soon: Tiara 12/25, boots 10/12.
 
