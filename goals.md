@@ -20,5 +20,7 @@ Last updated: 2026-10-27 (merc + inventory screenshot). Reset after the first Br
 ## Plans
 - **Insight for Ahsab** (Ral Tir Tal Sol, req lvl 27, 4os polearm): base is the Normal 4os Bill ilvl 38 in stash. Bill needs Str 95, Ahsab has 126 (156 reported later). Stash runes: Ral 4, Tir 5, Tal 1, Sol 3. Only 1 Tal, so Insight and Ancients' Pledge (Ral Ort Tal) compete. Insight first. Skip if his current polearm is already Insight.
 
+- **Insight base hunt (user choice 2026-10-27)**: look for Ogre Axe (qlvl 60, Str 195, Dex 75, avg 108), later Colossus Voulge (qlvl 64, Str 210) or Thresher (qlvl 71, Str 152, Dex 118). Must be Normal with exactly 4 sockets. Ahsab had Str 126 on the screenshot, 156 reported later, so he cannot equip an Ogre Axe yet (needs 195). Use Bill or Lance as a stopgap.
+
 ## Stash
 Lives in `stash.md` (generated from the newest PD2 Trader export by `scripts/import-stash.ps1`, refreshed by `/update`). Archived exports are in `stash/`. Re-export after any big change.
