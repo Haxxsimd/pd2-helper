@@ -1,7 +1,7 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (level 77 sheet and cold skill tab seen, Hell cleared, Baal killed). HC ladder.
+Last updated: 2026-10-27 (level 77 sheet, cold skill tab, Ahsab level 77 + Insight Ogre Axe seen). HC ladder.
 
 ## Smoke made and equipped (screenshot, sheet not yet seen)
 - Smoke max roll all res +50. Expected from the sheet 2 numbers: cold ~120, lightning ~129, fire ~165, poison ~127 (Stealth poison 30 lost). FCR 85 to 65 (on 63), FHR 62 unchanged. Life showed 850 / 850 on this screenshot (was 839), unexplained.
@@ -53,8 +53,8 @@ Last updated: 2026-10-27 (level 77 sheet and cold skill tab seen, Hell cleared, 
 Repair soon: Tiara 12/25, boots 10/12.
 
 ## Mercenary
-Ahsab, Act 2 Desert Guard, **level 59** (22,976,036 / 24,156,000 XP). Life 1050, Str 158, Dex 127, damage 380-968, defense 1,163, all resists 75.
-- Weapon: **Insight Bill** (Ral Tir Tal Sol, made 2026-10-27, ilvl 38, 4os full): two-hand 74-247, Meditation lvl 17, 35% FCR, 226% ED, +9 min dmg, 193% AR, fire 5-30, poison 75/5s, 15% crit, +12 all attributes, +2 mana per kill, 23% MF, splash. Not ethereal, durability was 72/100 earlier, current not seen.
+Ahsab, Act 2 Desert Guard, **level 77** (merc screen 2026-10-27): life 1530, Str ~208, Dex ~174 (partly hidden), resists in Hell fire 69 / cold 49 / lightning 49 / poison 49 (cap 75). Other stats and gear below are from level 59 unless noted.
+- Weapon: **Insight Ogre Axe** (Ral Tir Tal Sol, 4os full, **ethereal**, ilvl 65, seen 2026-10-27): two-hand 153-761, req Str 185 / Dex 65 / lvl 45, Meditation lvl 12 (was 17 on the Bill), 35% FCR, +237% ED, +9 min dmg, 211% AR, fire 5-30, poison 75/5s, 16% crit, +12 all attributes, +2 mana per kill, 23% MF, splash. **Durability 65/100 and cannot be repaired.** Replaced the Insight Bill (avg 160 to avg 457).
 - Helm: rare Ghoul Hood Full Helm, 2 sockets (contents not seen), def 23, 4% life leech, all res +5, +1 life per kill. Dur 29/30.
 - Body: **Boneflesh** Plate Mail (unique), def 231, 10% level 15 Bone Armor when struck, +235 AR, 5% life leech, 25% open wounds, +32 OW dps, +112% ED. Dur 36/60.
 - Belt: **Sigon's Wrap** (set), def 127, +20 life, fire res 20, +118 def (by level), 10% life leech. Dur 14/24.

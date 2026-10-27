@@ -22,7 +22,7 @@ Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt). Reset after the f
 
 ## Plans
 
-- **Insight upgrade hunt (optional, Insight Bill already made)**: Ogre Axe (qlvl 60, Str 195, Dex 75, avg 108), later Colossus Voulge (qlvl 64, Str 210) or Thresher (qlvl 71, Str 152, Dex 118). Must be Normal with exactly 4 sockets. Ahsab is Str 158 / Dex 127: Dex is fine, Str is 37 short for Ogre Axe. NM cows area level 64 is above the Ogre Axe qlvl 60, but I have no drop rates.
+- **Insight upgrade DONE 2026-10-27**: now in an ethereal 4os Ogre Axe on Ahsab. Ethereal, cannot be repaired, 65/100: plan a replacement base before it breaks (Colossus Voulge qlvl 64 Str 210, Thresher qlvl 71 Str 152 Dex 118; must be 4os with Normal quality, ethereal or not). Stash Ogre Axe (Normal, ilvl 64) was unsocketed.
 
 - **Larzuk NM reward used (2026-10-27)** on an eth Partizan, ilvl 64, 5 sockets (61-135 dmg, req Str 103 / Dex 57, durability 80/130). 5os cannot take Insight. 5os polearm runewords in data: Obedience (Hel Ko Thul Eth Fal), Grief, Destruction, Doom, Zenith, Honor (Amn El Ith Tir Sol). Honor needs Amn 1, El 1, Ith 1, Tir 1, Sol 1 and the stash now has Amn 2, El 3, Ith 2, Tir 5, Sol 5: check `data/` for Honor's polearm validity and merc suitability before acting. Not decided.
 
