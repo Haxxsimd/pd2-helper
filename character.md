@@ -1,7 +1,7 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (level 77 reported, Hell cleared, Baal killed; last verified sheet is level 71). HC ladder.
+Last updated: 2026-10-27 (level 77 sheet and cold skill tab seen, Hell cleared, Baal killed). HC ladder.
 
 ## Smoke made and equipped (screenshot, sheet not yet seen)
 - Smoke max roll all res +50. Expected from the sheet 2 numbers: cold ~120, lightning ~129, fire ~165, poison ~127 (Stealth poison 30 lost). FCR 85 to 65 (on 63), FHR 62 unchanged. Life showed 850 / 850 on this screenshot (was 839), unexplained.
@@ -11,9 +11,14 @@ Last updated: 2026-10-27 (level 77 reported, Hell cleared, Baal killed; last ver
 ## Level 70 sheet 2 (later screenshot, gear change not reported)
 - Resists: fire 115, **cold 70 (-5)**, lightning 79, poison 107 (cap 75). Str 53, Dex 42, life 839, mana 420, defense 313, AR 255. Blizzard damage 1388-1913. Cold mastery 42%, pierce 21%. FCR 85, FHR 62 unchanged. Attacker takes 21 (was 4), open wounds 20%/+194, MF 30. Lightning went 61 to 79 and attacker-takes rose, so something was swapped; unknown what. Treat the gear table as possibly out of date.
 
-## Level 77, Hell finished, Baal killed (player-reported, no screenshots)
-- Level 77. Hell difficulty cleared and Baal killed, so corrupted zones now apply in Hell games (`data/Zones.md`).
-- Stats, resists, FCR/FHR, skills, gear and Ahsab at 77 are NOT seen. The level 71 section below is the last verified state. Ask for a fresh sheet before judging breakpoints or resists.
+## Level 77 sheet (screenshot 2026-10-27, Hell cleared, Baal killed)
+- Level 77, XP 568,443,522 / 572,485,967 (about 91.5% into the level). Str 57, Dex 36, Vit 360, Eng 45. Life 908, mana 461, stamina 575, defense 294, AR 268. The sheet's second life number reads 1258 while the HUD says 908 / 908; ignore it.
+- **Blizzard damage 1591-2193** (was 1420-1950 at 71). Attack damage 120-187.
+- **Resist panel (Hell): fire 75, cold 70, lightning 75, poison 75.** Cold is 5 under the cap. At 71 in Nightmare the detail panel read 165 / 120 / 129 / 138, so cold 120 to 70 fits a Hell resist penalty of 50. That is my inference, not in `data/`. The detail panel at 77 would confirm it.
+- Defense 294 equals the level 71 base-defense total, so the 532 shown at 71 was a temporary buff (probably Shiver Armor). Smoke is assumed still worn, not seen.
+- Skills (cold tab, icon positions, unconfirmed): three skills at 26 (Blizzard, Ice Blast, Ice Bolt), one at 19 (probably Cold Mastery, was 13), the rest at 7. Skill choices remaining 0. Points since level 59 fit: Ice Bolt +13, the 19-skill +5.
+- FCR, FHR, run/walk and gear at 77 not seen.
+- Game note: "Corruption spreads in the Far Oasis and the Maggot Lair" was on screen (europe-west, 48 min remaining).
 
 ## Level 71 sheet (screenshots 2026-10-27, Nightmare, Rogue Encampment)
 - Level 71, XP 4.53% into the level. Str 53, Dex 36, Vit 335, Eng 45. Life 850, mana 443, stamina 544, defense 532, AR 225.
