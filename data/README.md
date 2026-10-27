@@ -23,6 +23,7 @@ Converted from https://wiki.projectdiablo2.com (fetched 2026-10-24) with `script
 | Loot filter syntax | `Filters.md` `Filter_Info.md` |
 
 ## Known gaps and quirks
+- `Item_Bases.md` has two socket tables. The one with single numbers (e.g. Partizan 4) is the old max. The one with 3/4/5 splits is max by ilvl (1-25 / 26-40 / 41+). Larzuk and recipes use the by-ilvl table. Read that one.
 - The runeword pages show **Before / After** columns (changes vs. the older version). Use **After**.
 - Page tables are flattened: nested tables, rowspans and icons can lose structure. If a table looks wrong, check the `raw/` HTML or the wiki source link.
 - Table-of-contents bullets from the wiki are left in at the top of each file.

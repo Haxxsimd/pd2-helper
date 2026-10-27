@@ -22,5 +22,7 @@ Last updated: 2026-10-27 (merc + inventory screenshot). Reset after the first Br
 
 - **Insight base hunt (user choice 2026-10-27)**: look for Ogre Axe (qlvl 60, Str 195, Dex 75, avg 108), later Colossus Voulge (qlvl 64, Str 210) or Thresher (qlvl 71, Str 152, Dex 118). Must be Normal with exactly 4 sockets. Ahsab had Str 126 on the screenshot, 156 reported later, so he cannot equip an Ogre Axe yet (needs 195). Use Bill or Lance as a stopgap.
 
+- **Larzuk NM reward used (2026-10-27)** on an eth Partizan, ilvl 64, now 5 sockets (61-135 dmg, req Str 103 / Dex 57, durability 80/130). 5os cannot take Insight (needs exactly 4). 5os polearm runewords in data: Obedience (Hel Ko Thul Eth Fal), Grief, Destruction, Doom, Zenith, Honor (Amn El Ith Tir Sol). Missing runes for all of them now (no Ko, Fal, Amn, Lo, Mal). Partizan max sockets by ilvl: 3/4/5 (ilvl 1-25 / 26-40 / 41+). Stash Normal Partizan ilvl 36 would cap at 4 but needs the cube socket recipe (Ral + Amn + Perfect Amethyst), no Amn. Insight now: use the Bill (4os) unless a 4os base drops.
+
 ## Stash
 Lives in `stash.md` (generated from the newest PD2 Trader export by `scripts/import-stash.ps1`, refreshed by `/update`). Archived exports are in `stash/`. Re-export after any big change.
