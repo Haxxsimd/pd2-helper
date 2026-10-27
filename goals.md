@@ -3,7 +3,7 @@
 Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
-1. **Resist gaps**: level 70 sheet shows cold 71 (-4) and lightning 61 (-14, lost with Gale Lock). Fire and poison capped. Planned fix: Smoke (Nef Lum, all res +30-50) in a 2os Normal chest, replacing Stealth. FCR would be 65 (still on 63), FHR 62 (Smoke 20 = Stealth 20). Needs the only Lum. Not done yet.
+1. **Resist gaps: fixed by Smoke (all res +50, made 2026-10-27).** Confirm on a fresh sheet: cold/lightning/fire/poison, FCR 65 (63 BP), FHR 62 (60 BP), Dex.
 2. **Repair**: Tiara 12/25, Rite of Passage 10/12. Merc: Sigon's Wrap 14/24, Boneflesh 36/60, Insight Bill (72/100 earlier, current not seen).
 3. **Level 70, still Nightmare**: NM cows (64) is the farm spot. Per-zone NM immunities are not in `data/`.
 4. **Skill check**: confirm the cold skill at 13 is Cold Mastery. Blizzard 25 / Ice Blast 25 displayed (base 20 each), 0 points left. Teleport is not learned.

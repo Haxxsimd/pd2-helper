@@ -3,6 +3,10 @@
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
 Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt, screenshots). HC ladder, still Nightmare.
 
+## Smoke made and equipped (screenshot, sheet not yet seen)
+- Smoke max roll all res +50. Expected from the sheet 2 numbers: cold ~120, lightning ~129, fire ~165, poison ~127 (Stealth poison 30 lost). FCR 85 to 65 (on 63), FHR 62 unchanged. Life showed 850 / 850 on this screenshot (was 839), unexplained.
+- Not confirmed: new sheet FCR/FHR, Dex (Stealth gave +6), run/walk, Stealth item status.
+
 ## Level 70 sheet 2 (later screenshot, gear change not reported)
 - Resists: fire 115, **cold 70 (-5)**, lightning 79, poison 107 (cap 75). Str 53, Dex 42, life 839, mana 420, defense 313, AR 255. Blizzard damage 1388-1913. Cold mastery 42%, pierce 21%. FCR 85, FHR 62 unchanged. Attacker takes 21 (was 4), open wounds 20%/+194, MF 30. Lightning went 61 to 79 and attacker-takes rose, so something was swapped; unknown what. Treat the gear table as possibly out of date.
 
@@ -53,7 +57,7 @@ Curse res 0.
 | Weapon I | **Spirit** Crystal Sword (Tal Thul Ort Amn, 4os full, ilvl 64) | 5-15 dmg, req Str 37 / lvl 25 (-15%), +1 all skills, FCR 25, FHR 25, adds 1-50 lightning, 3-14 cold, 75 poison/5s, 7% life leech, +15 vit, +68 mana, magic absorb 3, splash. Dur 40/40 |
 | Weapon II | not seen | |
 | Offhand | **Ancients' Pledge** Spiked Shield (Ral Ort Tal, 3os full, ilvl 24) | def 31, 28% block, req Str 30 / lvl 21, +50% ED, cold res 43, lightning/fire/poison res 48 each, attacker takes 4, 10% damage taken as mana. Replaced Swordback Hold |
-| Body | **Stealth** Hard Leather Armor (Tal Eth, 2os full) | FCR 20, FHR 20, FRW 10, +6 Dex, mana regen 20%, poison res 30%, +15 stamina |
+| Body | **Smoke** Splint Mail (Nef Lum, 2os full, ilvl 20, made 2026-10-27) | def 147, dur 30/30, req Str 51 / lvl 37, FHR 20, +75% ED, +280 def vs missile, +10 Energy, **all res +50 (max roll)**, -1 light radius, level 6 Weaken (18 charges). Replaced Stealth (FCR 20, FHR 20, FRW 10, +6 Dex, mana regen 20%, poison res 30) 
 | Helm | **Cruel Horn** rare Tiara (ilvl 79, req lvl 52, max 3 sockets) | def 44, +2 cold skills, FCR 10, 8% life leech, all res +17, phys dmg taken -8. **Dur 12/25** |
 | Amulet | **Dread Emblem** rare Amulet (ilvl 79, req lvl 34) | +2 cold skills, +4 max dmg, replenish life 6, poison res 22%, +2 mana per kill |
 | Ring 1 | **Grim Hold** rare Ring (corrupted, req lvl 50) | +13 min dmg, +52 AR, 5% mana leech, +8 Dex, +20 life, +48 mana, lightning res 16 |
