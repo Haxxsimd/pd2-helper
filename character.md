@@ -1,7 +1,7 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (merc + gear screenshot). Level 30, Normal, Act 5. HC ladder.
+Last updated: 2026-10-27 (merc + gear screenshot). Sheet below is level 30; player reports level 56, NM cows. HC ladder.
 
 ## Stats
 - Sheet (level 30): Str 45, Dex 32, Vit 120, Eng 50. Life 444, mana 213, defense 397, attack rating 167, stamina 303.
