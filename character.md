@@ -3,6 +3,9 @@
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
 Last updated: 2026-10-27 (level 70 sheet + Plague Chain belt, screenshots). HC ladder, still Nightmare.
 
+## Level 70 sheet 2 (later screenshot, gear change not reported)
+- Resists: fire 115, **cold 70 (-5)**, lightning 79, poison 107 (cap 75). Str 53, Dex 42, life 839, mana 420, defense 313, AR 255. Blizzard damage 1388-1913. Cold mastery 42%, pierce 21%. FCR 85, FHR 62 unchanged. Attacker takes 21 (was 4), open wounds 20%/+194, MF 30. Lightning went 61 to 79 and attacker-takes rose, so something was swapped; unknown what. Treat the gear table as possibly out of date.
+
 ## Level 70 update (screenshots 2026-10-27)
 - Level 70, XP 28.59% into the level. Str 52, Dex 43, Vit 330, Eng 35. Life 839, mana 420, stamina 553, defense 297, AR 247.
 - Resists (sheet, cap 75): fire 108 (capped), **cold 71 (-4)**, **lightning 61 (-14)**, poison 122 (capped). Lightning dropped because Gale Lock (27 lightning res) was swapped out.
