@@ -1,7 +1,13 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (level 59 sheet, all gear tooltips, merc gear, skill tabs). HC ladder, farming NM cows.
+Last updated: 2026-10-27 (level 60 sheet reported as text, no screenshot; gear tooltips below are from level 59). HC ladder, farming NM cows.
+
+## Level 60 update (player-reported sheet numbers, gear change not reported)
+- Level 60. Life 717, mana 390, Blizzard 1026-1412.
+- Resists: fire 75, **cold 71 (-4)**, lightning 75, poison 75. Cold was 48 at level 59, so something in the gear changed. What was swapped is unknown; the gear table below may be out of date.
+- FCR, FHR, defense, stats, skills and merc at 60 not seen. Treat the FCR 65 / FHR 62 figures below as level 59 values.
+- Stat plan: all level-up points to Vit.
 
 ## Stats (level 59)
 - XP 110,664,704, next level 117,772,849 (5.00% into the level). Str 52, Dex 40, Vit 275, Eng 35.
