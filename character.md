@@ -40,10 +40,10 @@ Last updated: 2026-10-27 (merc + gear screenshot). Level 30, Normal, Act 5. HC l
 | Boots | leather boots | tooltip not seen |
 
 ## Mercenary
-Ahsab, Act 2 Desert Guard (screenshot 2026-10-27). Level 41, XP 7,771,008, next 8,343,720. Life 620, Str 126 (player reports 156 later on 2026-10-27, source unseen), Dex 100, damage 310-817, defense 564. Resists fire 67, cold 75, lightning 47, poison 47.
-- Wearing a polearm (tooltip not seen), purple helm, dark body armor, silver belt, gauntlets, greaves. Item stats unknown.
-- A socketed polearm (blue slot) is also in Bruks' inventory.
-- Aura and life leech not confirmed. The old Bruks' Ahsab (level 59, Insight partizan) is dead state, see `handoffs/2026-10-24-old-bruks.md`.
+Ahsab, Act 2 Desert Guard (screenshots 2026-10-27). Latest: life 975, resists fire 75 / cold 75 / lightning 73 / poison 73, level appears to be 50 (text partly hidden). Earlier screenshot: level 41, life 620, Str 126; player reports Str 156.
+- Weapon: **Insight Bill** (Ral Tir Tal Sol, made 2026-10-27, ilvl 38, 4os full): two-hand 74-247, durability 72/100, Meditation aura lvl 17, 35% FCR, 226% ED, +9 min dmg, 193% AR, fire 5-30, poison 75/5s, 15% crit, +12 all attributes, +2 mana per kill, 23% MF, splash. Not ethereal, so it loses durability and needs repair.
+- Other gear: purple helm, golden breast plate (changed since the first screenshot), greaves. Gloves and belt not seen in the latest shot. Item stats unknown.
+- Life leech not confirmed. The old Bruks' Ahsab (level 59, Insight partizan) is dead state, see `handoffs/2026-10-24-old-bruks.md`.
 
 ## Breakpoints (Sorceress, verified against `data/Breakpoints.md`)
 - FCR Normal Spells (Blizzard, Ice Blast, everything but CL/FO): 0 / 9 / 20 / 37 / 63 / 105 / 200
