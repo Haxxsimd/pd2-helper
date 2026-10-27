@@ -40,7 +40,7 @@ Last updated: 2026-10-27 (merc + gear screenshot). Level 30, Normal, Act 5. HC l
 | Boots | leather boots | tooltip not seen |
 
 ## Mercenary
-Ahsab, Act 2 Desert Guard (screenshot 2026-10-27). Level 41, XP 7,771,008, next 8,343,720. Life 620, Str 126, Dex 100, damage 310-817, defense 564. Resists fire 67, cold 75, lightning 47, poison 47.
+Ahsab, Act 2 Desert Guard (screenshot 2026-10-27). Level 41, XP 7,771,008, next 8,343,720. Life 620, Str 126 (player reports 156 later on 2026-10-27, source unseen), Dex 100, damage 310-817, defense 564. Resists fire 67, cold 75, lightning 47, poison 47.
 - Wearing a polearm (tooltip not seen), purple helm, dark body armor, silver belt, gauntlets, greaves. Item stats unknown.
 - A socketed polearm (blue slot) is also in Bruks' inventory.
 - Aura and life leech not confirmed. The old Bruks' Ahsab (level 59, Insight partizan) is dead state, see `handoffs/2026-10-24-old-bruks.md`.

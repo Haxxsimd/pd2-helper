@@ -18,7 +18,7 @@ Last updated: 2026-10-27 (merc + inventory screenshot). Reset after the first Br
 - 2026-10-27 export: Swordback Hold, Rare Buckler, Rare Demonhide Boots, Rare Light Belt, Rare Spiked Shield, Angel's Amulet and Amn left the stash and were not reported. The screenshot shows Swordback Hold (spiked shield) equipped, so Ancients' Pledge is NOT made on this Bruks. The old `handoff.md` was the dead Bruks and is now `handoffs/2026-10-24-old-bruks.md`. Buckler, boots, belt and amulet are probably equipped, unconfirmed.
 
 ## Plans
-- **Insight for Ahsab** (Ral Tir Tal Sol, req lvl 27, 4os polearm): base is the Normal 4os Bill ilvl 38 in stash. Bill needs Str 95, Ahsab has 126. Stash runes: Ral 4, Tir 5, Tal 1, Sol 3. Only 1 Tal, so Insight and Ancients' Pledge (Ral Ort Tal) compete. Insight first. Skip if his current polearm is already Insight.
+- **Insight for Ahsab** (Ral Tir Tal Sol, req lvl 27, 4os polearm): base is the Normal 4os Bill ilvl 38 in stash. Bill needs Str 95, Ahsab has 126 (156 reported later). Stash runes: Ral 4, Tir 5, Tal 1, Sol 3. Only 1 Tal, so Insight and Ancients' Pledge (Ral Ort Tal) compete. Insight first. Skip if his current polearm is already Insight.
 
 ## Stash
 Lives in `stash.md` (generated from the newest PD2 Trader export by `scripts/import-stash.ps1`, refreshed by `/update`). Archived exports are in `stash/`. Re-export after any big change.
