@@ -1,7 +1,7 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-26 (screenshots). Level 30, Normal, Act 5. HC ladder.
+Last updated: 2026-10-27 (merc + gear screenshot). Level 30, Normal, Act 5. HC ladder.
 
 ## Stats
 - Sheet (level 30): Str 45, Dex 32, Vit 120, Eng 50. Life 444, mana 213, defense 397, attack rating 167, stamina 303.
@@ -27,9 +27,9 @@ Last updated: 2026-10-26 (screenshots). Level 30, Normal, Act 5. HC ladder.
 ## Gear (as seen 2026-10-26, level 30)
 | Slot | Item | Key stats |
 |---|---|---|
-| Weapon I | blue orb-type weapon shown in the slot | tooltip never seen. Believed ~20 FCR and large cold res (inferred from the level 25 swap) |
-| Weapon II / swap | Spirit Crystal Sword (Tal Thul Ort Amn, made 10-26) | 7% life leech, adds 1-50 lightning, 3-14 cold, poison dmg, FCR 25, FHR 25. Not visible in slot I at level 30, unclear whether it is on the swap slot |
-| Offhand | Swordback Hold (unique Spiked Shield) | 48% block, req Str 30 / lvl 15, +20% blocking, 50% open wounds, +8 OW dps, 46% ED, +10 def, attacker takes 30 |
+| Weapon I | Spirit Crystal Sword (Tal Thul Ort Amn, made 10-26), sword shown in slot I on 2026-10-27 | 7% life leech, adds 1-50 lightning, 3-14 cold, poison dmg, FCR 25, FHR 25. The old blue orb is no longer in slot I |
+| Weapon II / swap | not seen | |
+| Offhand | Swordback Hold (unique Spiked Shield), confirmed on screenshot 2026-10-27 | 48% block, req Str 30 / lvl 15, +20% blocking, 50% open wounds, +8 OW dps, 46% ED, +10 def, attacker takes 30 |
 | Body | Stealth (Hard Leather Armor, Tal Eth, 2os full) | def 25, req lvl 17, +20% FCR, +20% FHR, +10% FRW, +6 Dex, mana regen 20%, +15 stamina, poison res 30%, magic dmg taken -3 |
 | Helm | Glyph Casque (rare Circlet) | def 69, req lvl 27, +1 sorceress skills, +91% ED, +39 life, fire res 11%, magic dmg taken -2 |
 | Amulet | Angel's Amulet (magic) | req lvl 27, ilvl 64, +1 sorceress skills. Suffix line not visible in the screenshot (stash shows it as "of Health") |
@@ -40,7 +40,10 @@ Last updated: 2026-10-26 (screenshots). Level 30, Normal, Act 5. HC ladder.
 | Boots | leather boots | tooltip not seen |
 
 ## Mercenary
-Not visible. Top-left portraits are party members. Status unknown.
+Ahsab, Act 2 Desert Guard (screenshot 2026-10-27). Level 41, XP 7,771,008, next 8,343,720. Life 620, Str 126, Dex 100, damage 310-817, defense 564. Resists fire 67, cold 75, lightning 47, poison 47.
+- Wearing a polearm (tooltip not seen), purple helm, dark body armor, silver belt, gauntlets, greaves. Item stats unknown.
+- A socketed polearm (blue slot) is also in Bruks' inventory.
+- Aura and life leech not confirmed. The old Bruks' Ahsab (level 59, Insight partizan) is dead state, see `handoffs/2026-10-24-old-bruks.md`.
 
 ## Breakpoints (Sorceress, verified against `data/Breakpoints.md`)
 - FCR Normal Spells (Blizzard, Ice Blast, everything but CL/FO): 0 / 9 / 20 / 37 / 63 / 105 / 200
