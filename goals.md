@@ -1,6 +1,6 @@
 # Goals
 
-Last updated: 2026-10-26 (level 30). Reset after the first Bruks died; old goals are in git history.
+Last updated: 2026-10-27 (level 30). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
 1. **Resists gap**: fire 54, cold 46, lightning 42, poison 47 (cap 75). Largest gap is cold 29, lightning 33. Fix before Nightmare.
@@ -14,7 +14,8 @@ Last updated: 2026-10-26 (level 30). Reset after the first Bruks died; old goals
 ## Stash finds (2026-10-26 export)
 - Rare Tiara ilvl 79, Rare Amulet ilvl 79 (+2 cold skills, +4 max dmg, replenish life 6, poison res 22%), Rare Amulet ilvl 58 (see above).
 - Rare Buckler: +75 life, 57% ED, fire/poison res 16%, dmg taken -14% (compare with Swordback Hold: loses 48% block and attacker-takes-30).
-- Spirit is made. Ancients' Pledge (Ral Ort Tal) has no 3os shield in stash.
+- Spirit is made. Ancients' Pledge (Ral Ort Tal): as of the 2026-10-27 export the stash holds 3os Normal Kite Shields (ilvl 19, 23) and a 3os Spiked Shield (ilvl 24), but only 1 Tal (3 -> 1). Ral 4, Ort 5.
+- 2026-10-27 export: Swordback Hold, Rare Buckler, Rare Demonhide Boots, Rare Light Belt, Rare Spiked Shield, Angel's Amulet and Amn left the stash and were not reported. Likely equipped or used. `handoff.md` says Pledge is already on a kite shield, but `character.md` still lists Swordback Hold. **Unresolved: need the offhand tooltip or a screenshot.**
 
 ## Stash
 Lives in `stash.md` (generated from the newest PD2 Trader export by `scripts/import-stash.ps1`, refreshed by `/update`). Archived exports are in `stash/`. Re-export after any big change.
