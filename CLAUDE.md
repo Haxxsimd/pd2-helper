@@ -36,4 +36,5 @@ Keep conversations short. When one gets long, update `character.md`, then write 
 - `scripts/html2md.ps1` — HTML to markdown converter; `scripts/import-stash.ps1` — stash export importer
 - `filter/` — loot filter files
 - `handoffs/` — dated session handoffs
+- `guides/` — saved reference builds from other players (see `guides/README.md`)
 - `.claude/commands/` — slash commands: `/status` `/gear` `/update` `/farm` `/rune` `/filter` `/handoff`
