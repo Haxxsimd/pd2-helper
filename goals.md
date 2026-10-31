@@ -1,10 +1,10 @@
 # Goals
 
-Last updated: 2026-10-31 (end of session: MF set, evaluations, stash re-import). Reset after the first Bruks died; old goals are in git history.
+Last updated: 2026-11-01 (level 86, new Spirit sword, Pledge offhand, all resists 75). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
-1. **Resists are under cap.** Panel with Plague Slippers: cold 51, lightning 48, poison 39 (fire capped). Wearing Wyrmhide Boots now: expect cold 36, lightning 39, poison 63. Re-read the panel with Wyrmhide on and fix `character.md`. Cold 39 under cap is the biggest gap.
-2. **FCR 105 reached** (Normal Spells). Next breakpoint is 200, ignore.
+1. **Resists capped** (2026-11-01 panel): fire, cold, lightning, poison all 75 with Ancients' Pledge. The cost is Splendor's +1 all skills, FCR 20, FBR 20 and 10 energy (Blizzard 1906-2628 to 1744-2403).
+2. **FCR**: estimated 92 (not read), 13 below the 105 breakpoint, since the Pledge swap costs 20 and the new Spirit gives +7. Get the panel value. Splendor back would restore 105 but drops resists.
 3. **FHR 83, 3 short of 86.** A 5% FHR charm closes it.
 4. **Merc**: FHR 41, 1 short of 42. Life leech fell from 29% to 8% after the gear rebuild (Boneflesh and Sigon's gone). Insight Ogre Axe is ethereal and cannot be repaired (65/100 on 10-27, current durability not in the API).
 5. **Repair/durability**: not in the API. Check Tiara (12/25 on 10-27), Smoke charges (13/18 Weaken), merc gear.
