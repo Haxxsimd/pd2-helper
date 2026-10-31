@@ -1,6 +1,6 @@
 # Goals
 
-Last updated: 2026-10-31 (live API pull, then level 85 and in-game panel). Reset after the first Bruks died; old goals are in git history.
+Last updated: 2026-10-31 (end of session: MF set, evaluations, stash re-import). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)
 1. **Resists are under cap.** Panel with Plague Slippers: cold 51, lightning 48, poison 39 (fire capped). Wearing Wyrmhide Boots now: expect cold 36, lightning 39, poison 63. Re-read the panel with Wyrmhide on and fix `character.md`. Cold 39 under cap is the biggest gap.
@@ -28,6 +28,13 @@ Last updated: 2026-10-31 (live API pull, then level 85 and in-game panel). Reset
 - Infernostride left the stash (now on Ahsab). Not found in the stash and not on the character: Ring of the Apprentice, Eagle Gyre, Ghoul Hood.
 - Runes since 10-27: Ral 9 to 1, Shael 9 to 2, Thul 8 to 3, Sol 6 to 2, El 5 to 2, Amn 4 to 2, Hel 5 to 2, Eth 8 to 4 (Splendor used Eth + Lum); Ort 5 to 10, Io 1 to 3, Nef 3 to 4. Gems went up a lot.
 - Magic Gold Maiden Javelins x60 and Rare Heavy Bolts x161 are stack items; ignore for sorc.
+
+## Evaluated 2026-10-31 (no action needed unless noted)
+- **Skin of the Vipermagi** (found, in inventory): +1 all skills, FCR 30, all res +21. Not a straight swap for Smoke: resists fall 29 each (cold to about 7). Worth it only if FCR and resist can be rebalanced elsewhere (surplus 30 FCR frees ring/belt slots).
+- **Memory** (Lum Io Sol Eth): runes on hand, **no 4os staff base** (needs one). +4 all skills, FCR 33, but two-handed (loses Splendor).
+- **Duress** (Shael Um Thul): makeable, not an upgrade over Smoke (-35 on fire/lightning/poison, +20 FHR).
+- Rejected: Tal Rasha's Lidless Eye (set piece, no +all skills), Loath Song (lightning orb), Glyph Visor (no FCR, Cruel Horn stays), eth Mancatcher (Ral+Amn socketed, no runeword fits), Skull Mangler (WW barb idea, not Bruks).
+- Reference builds saved in `guides/` (Hiim Blizzard S14 and five more). Skull Collector + 6 cold facets is the aspirational weapon.
 
 ## Plans
 

@@ -1,7 +1,7 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Older sheets (levels 70/71/77) and old gear are in git history (commit a1deca3 and earlier).
-Last updated: 2026-10-31 from the live PD2 API (`https://api.projectdiablo2.com/game/character/bruks`, public, no login), then level 85 and the in-game panel (player screenshots). HC ladder, alive.
+Last updated: 2026-10-31 (MF set noted at the end of the session) from the live PD2 API (`https://api.projectdiablo2.com/game/character/bruks`, public, no login), then level 85 and the in-game panel (player screenshots). HC ladder, alive.
 
 ## Data source
 - `curl https://api.projectdiablo2.com/game/character/bruks` returns the full character, equipped items, inventory charms and mercenary as JSON. It has no defense, durability, resist totals or merc level; those are computed or unknown below.
@@ -43,6 +43,10 @@ Last updated: 2026-10-31 from the live PD2 API (`https://api.projectdiablo2.com/
 - FHR: Jade Large +8, Lizard's Large +8, Small of Balance +5. Total **21**.
 - Resists: Ruby Large fire 15, Crimson Small fire 5, Azure Small cold 5, Jade Large poison 11, Beryl Small poison 5 (also adds 7-12 cold damage).
 - Other: Ruby Large +3 Dex, Small of Strength +2 Str, Small of Fortune 4% and Small of Good Luck 6% MF, Small of Inertia FRW 3.
+
+## MF set (temporary, reported 2026-10-31)
+- Player is MFing with **Gemmed Death Mask <3>** (3 sockets, 72% MF, ilvl 64, 13/20) instead of Cruel Horn. Cruel Horn (+2 cold, FCR 10, 8% leech, all res +17, phys -8) is back in the stash or inventory. Using the Mask drops FCR 105 to 95 (below the breakpoint) and costs +2 cold skills.
+- Panel while in the MF set (level 85, XP 1,125,210,114): Dex 37, defense 592, life 1131, fire 75, cold 34, lightning 73, poison 22, Blizzard 1631-22xx. The weapon slot shows a different sword and the gloves look different, so other slots changed too. Full MF gear not reported. The Blizzard set above is the main set.
 
 ## Panel values (in-game, level 85)
 - **FCR 105** = **on the Normal Spells breakpoint (105)**, next 200. Blizzard and Ice Blast use this row. My earlier computed 95 was 10 low (a source I did not count).
