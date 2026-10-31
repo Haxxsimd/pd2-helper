@@ -1,77 +1,78 @@
 # Bruks — HC Ladder Blizzard Sorceress (second Bruks)
 
-Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Full old state is in git history (commit e1ba1ea and earlier).
-Last updated: 2026-10-27 (level 77 sheet, cold skill tab, Ahsab level 77 + Insight Ogre Axe seen). HC ladder.
+Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Older sheets (levels 70/71/77) and old gear are in git history (commit a1deca3 and earlier).
+Last updated: 2026-10-31 from the live PD2 API (`https://api.projectdiablo2.com/game/character/bruks`, public, no login). HC ladder, alive.
 
-## Smoke made and equipped (screenshot, sheet not yet seen)
-- Smoke max roll all res +50. Expected from the sheet 2 numbers: cold ~120, lightning ~129, fire ~165, poison ~127 (Stealth poison 30 lost). FCR 85 to 65 (on 63), FHR 62 unchanged. Life showed 850 / 850 on this screenshot (was 839), unexplained.
-- Not confirmed: new sheet FCR/FHR, Dex (Stealth gave +6), run/walk, Stealth item status.
-- Amulet is now the corrupted Glacial Amulet (+3 cold skills, +2 mana per kill): +1 cold skill vs Dread Emblem, loses replenish life 6 and poison res 22. Blizzard should be one level higher, new sheet not seen. Gold on char 313,996.
+## Data source
+- `curl https://api.projectdiablo2.com/game/character/bruks` returns the full character, equipped items, inventory charms and mercenary as JSON. It has no defense, durability, resist totals or merc level; those are computed or unknown below.
+- `attributes` in the API are **base** values (gear bonuses not included). Totals below are computed from the gear.
 
-## Level 70 sheet 2 (later screenshot, gear change not reported)
-- Resists: fire 115, **cold 70 (-5)**, lightning 79, poison 107 (cap 75). Str 53, Dex 42, life 839, mana 420, defense 313, AR 255. Blizzard damage 1388-1913. Cold mastery 42%, pierce 21%. FCR 85, FHR 62 unchanged. Attacker takes 21 (was 4), open wounds 20%/+194, MF 30. Lightning went 61 to 79 and attacker-takes rose, so something was swapped; unknown what. Treat the gear table as possibly out of date.
+## Stats (API 2026-10-31)
+- **Level 84**, XP 1,031,166,851. Gold on char 9,908.
+- Base: Str 50, Dex 25, Vit 385, Eng 35. No unspent stat or skill points.
+- Life 1115, mana 470, stamina 632.
+- Estimated totals with gear and charms: Str 57 (ring +7), Dex 34 (ring +6, charm +3), Vit 410 (Spirit +15, ring +10), Eng 55 (Smoke +10, Splendor +10).
 
-## Level 77 sheet (screenshot 2026-10-27, Hell cleared, Baal killed)
-- Level 77, XP 568,443,522 / 572,485,967 (about 91.5% into the level). Str 57, Dex 36, Vit 360, Eng 45. Life 908, mana 461, stamina 575, defense 294, AR 268. The sheet's second life number reads 1258 while the HUD says 908 / 908; ignore it.
-- **Blizzard damage 1591-2193** (was 1420-1950 at 71). Attack damage 120-187.
-- **Resist panel (Hell): fire 75, cold 70, lightning 75, poison 75.** Cold is 5 under the cap. At 71 in Nightmare the detail panel read 165 / 120 / 129 / 138, so cold 120 to 70 fits a Hell resist penalty of 50. That is my inference, not in `data/`. The detail panel at 77 would confirm it.
-- Defense 294 equals the level 71 base-defense total, so the 532 shown at 71 was a temporary buff (probably Shiver Armor). Smoke is assumed still worn, not seen.
-- Skills (cold tab, icon positions, unconfirmed): three skills at 26 (Blizzard, Ice Blast, Ice Bolt), one at 19 (probably Cold Mastery, was 13), the rest at 7. Skill choices remaining 0. Points since level 59 fit: Ice Bolt +13, the 19-skill +5.
-- FCR, FHR, run/walk and gear at 77 not seen.
-- Game note: "Corruption spreads in the Far Oasis and the Maggot Lair" was on screen (europe-west, 48 min remaining).
+## Skills (API base points; displayed = base + 2 all skills + 5 cold)
+- Blizzard 20, Ice Blast 20, Ice Bolt 20, Cold Mastery 20 (all four displayed 27).
+- Chilling Armor 4. One point each: Warmth, Cold Enchant, Static Field, Telekinesis, Frost Nova, Shiver Armor, **Teleport**, Glacial Spike, **Lesser Hydra**.
+- Teleport and Lesser Hydra are new since the level 77 note ("Teleport not learned"). Frozen Orb not taken (rejected: synergies 4%/lvl vs Blizzard 12% + 12%).
+- Blizzard synergies: Ice Bolt +12%/lvl, Ice Blast +12%/lvl.
+- Blizzard damage at level 84 not seen (was 1591-2193 at 77).
 
-## Level 71 sheet (screenshots 2026-10-27, Nightmare, Rogue Encampment)
-- Level 71, XP 4.53% into the level. Str 53, Dex 36, Vit 335, Eng 45. Life 850, mana 443, stamina 544, defense 532, AR 225.
-- **Blizzard damage 1420-1950.** Cold mastery 42%, cold pierce 21%. Life leech 15, mana leech 5, MF 30. Attacker takes 4, phys DR 8, absorb 3.
-- **Resists (cap 75): fire 165, cold 120, lightning 129, poison 138.** All capped; buffers above the cap: +90 / +45 / +54 / +63.
-- **FCR 65**: Spirit 25 + Plague Chain 20 + Tiara 10 + Ring of the Apprentice 10. On 63, next 105 (40 short).
-- **FHR 70**: Spirit 25 + Smoke 20 + Plague Chain 17 = 62, so 8 comes from something unseen (the gloves look different in the screenshot). On 60, next 86. Run/walk 20.
-- Gear changes made today: Smoke Splint Mail (Nef Lum, all res +50) replaced Stealth; Plague Chain replaced Gale Lock; Glacial Amulet (+3 cold) replaced Dread Emblem. Gloves in the screenshot are golden, not Beast Hold: tooltip not seen.
-- Weapon II seen: Eagle Gyre rare Glowing Orb (ilvl 51, req lvl 35, 2 max sockets, 8-21 dmg, dur 40/40): +2 fire skills, FCR 20, +2 Ice Bolt, +15 Dex, +16 Energy, +13 life, +15 mana, cold res 20. Offhand in that set is a round red shield, tooltip not seen. Spirit stays: +1 all skills (Blizzard, Ice Blast, Ice Bolt each +1) and FHR 25 and 7% leech beat +2 Ice Bolt alone.
-- Stat plan: all level-up points to Vit.
-
-## Skills (displayed levels, include +5 cold from gear: +2 Tiara, +2 Dread Emblem, +1 Spirit all skills)
-- Cold: Blizzard 25, Ice Blast 25, Ice Bolt 12, Frost Nova 6, Glacial Spike 6, Cold Enchant 6, Shiver Armor 6, plus one cold skill at 13 (icon position fits Cold Mastery, unconfirmed). Frozen Orb not taken.
-- Lightning: Charged Bolt 2, Static Field 2, Telekinesis 2 (1 point each). Teleport not learned. Fire: Warmth 2 (1 point).
-- Base levels (displayed minus bonus): Blizzard 20, Ice Blast 20, Ice Bolt 7. Blizzard synergies: Ice Bolt +12%/lvl, Ice Blast +12%/lvl.
-- Frozen Orb rejected (synergies 4%/lvl vs Blizzard 12%+12%).
-
-## Gear (tooltips seen 2026-10-27)
+## Gear (API 2026-10-31; defense and durability are not in the API)
 | Slot | Item | Key stats |
 |---|---|---|
-| Weapon I | **Spirit** Crystal Sword (Tal Thul Ort Amn, 4os full, ilvl 64) | 5-15 dmg, req Str 37 / lvl 25 (-15%), +1 all skills, FCR 25, FHR 25, adds 1-50 lightning, 3-14 cold, 75 poison/5s, 7% life leech, +15 vit, +68 mana, magic absorb 3, splash. Dur 40/40 |
-| Weapon II | **Eagle Gyre** rare Glowing Orb (ilvl 51) | +2 fire skills, FCR 20, +2 Ice Bolt, +15 Dex, +16 Energy, +13 life, +15 mana, cold res 20. Alternate set, with an unseen round red shield |
-| Offhand | **Ancients' Pledge** Spiked Shield (Ral Ort Tal, 3os full, ilvl 24) | def 31, 28% block, req Str 30 / lvl 21, +50% ED, cold res 43, lightning/fire/poison res 48 each, attacker takes 4, 10% damage taken as mana. Replaced Swordback Hold |
-| Body | **Smoke** Splint Mail (Nef Lum, 2os full, ilvl 20, made 2026-10-27) | def 147, dur 30/30, req Str 51 / lvl 37, FHR 20, +75% ED, +280 def vs missile, +10 Energy, **all res +50 (max roll)**, -1 light radius, level 6 Weaken (18 charges). Replaced Stealth (FCR 20, FHR 20, FRW 10, +6 Dex, mana regen 20%, poison res 30) 
-| Helm | **Cruel Horn** rare Tiara (ilvl 79, req lvl 52, max 3 sockets) | def 44, +2 cold skills, FCR 10, 8% life leech, all res +17, phys dmg taken -8. **Dur 12/25** |
-| Amulet | **Glacial Amulet** (corrupted, ilvl 64, req lvl 45) | +3 cold skills (max roll), +2 mana per kill. Replaced Dread Emblem (+2 cold, +4 max dmg, replenish life 6, poison res 22, now in stash) |
-| Ring 1 | **Grim Hold** rare Ring (corrupted, req lvl 50) | +13 min dmg, +52 AR, 5% mana leech, +8 Dex, +20 life, +48 mana, lightning res 16 |
-| Ring 2 | Ring of the Apprentice (magic) | FCR 10 |
-| Gloves | **unseen golden gloves** (screenshot 2026-10-27; Beast Hold was worn before: def 8, +17% ED, +1 Dex, cold res 8) | tooltip not seen |
-| Belt | **Plague Chain** rare Heavy Belt (ilvl 66, req lvl 41) | def 19, 12% level 4 Nova when struck, FCR 20, FHR 17, +184% ED, fire res 22, poison res 11. Dur 17/18. Replaced Gale Lock |
-| Boots | **Rite of Passage** (Disciple set, ethereal Demonhide Boots) | def 61, FRW 30, +25 defense, +25 max stamina, cannot be frozen. Dur 10/12. Only set piece worn |
-Repair soon: Tiara 12/25, boots 10/12.
+| Weapon I | **Spirit** Crystal Sword (Tal Thul Ort Amn, 4os full, ilvl 64) | +1 all skills, FCR 25, FHR 25, adds 1-50 lightning, 3-14 cold, 75 poison/5s, 7% life leech, +15 vit, +68 mana, magic absorb 3, splash, req -15% |
+| Offhand | **Splendor** Kite Shield (Eth Lum, 2os full, Superior, ilvl 19) | +1 all skills, FCR 20, FBR 20, +93% ED, +10 energy, mana regen 20%, +50% gold, 27% MF, +3 light radius, +17% max durability. **New, replaces Ancients' Pledge** |
+| Helm | **Cruel Horn** rare Tiara (ilvl 79) | +2 cold skills, FCR 10, 8% life leech, all res +17, phys dmg taken -8 |
+| Amulet | **Glacial Amulet of Health** (corrupted, ilvl 64) | +3 cold skills, +2 mana per kill |
+| Body | **Smoke** Splint Mail (Nef Lum, 2os full) | FHR 20, +75% ED, +280 def vs missile, +10 energy, all res +50, -1 light radius, level 6 Weaken (13/18 charges) |
+| Gloves | rare Heavy Gloves (corrupted, ilvl 68) | 13% pierce (corrupted), +14% ED, +68% ED def, +3 mana per kill, +80% gold, 22% MF. No skills, FCR or res |
+| Belt | **Plague Chain** rare Heavy Belt (ilvl 66) | 12% level 4 Nova when struck, FCR 20, FHR 17, +184% ED, fire res 22, poison res 11 |
+| Boots | rare **Wyrmhide Boots** (corrupted, ilvl 81) | FRW 20, +58% ED def (corrupted), cold res 14, fire res 27, poison res 24, 12% MF, repairs 1 durability in 0.3s. **Replaces Rite of Passage** |
+| Ring 1 (left) | rare Ring (ilvl 81) | 10% level 3 Nova when struck, FCR 10, +75 AR, +7 Str, lightning res 30, cold/fire/poison res 3 |
+| Ring 2 (right) | rare Ring (corrupted, ilvl 68, req lvl 59) | FCR 10, +94 AR, +6 Dex, +10 Vit (corrupted), replenish life 16, all res +12. **Replaces Grim Hold** and Ring of the Apprentice |
+| Switch | **Visceratuant** Defender (corrupted unique, 0/1 sockets) in the left-hand switch slot | +1 sorc skills, FBR 30, 30% block, +9% lightning skill damage, +116% ED, attacker takes lightning 47. Right-hand switch slot is empty (Eagle Gyre is no longer on the character) |
+- **Life leech from gear: 15%** (Tiara 8 + Spirit 7). No mana leech.
+
+### Charms (all in inventory, all count)
+- Life: Small of Substinence +14, Grand of Substinence +32 / +32 / +30, Large of Substinence +25, Small Vita +18 (+9 AR). Total about **151**.
+- Mana: Serpent's Grand +46, Serpent's Small +16, Snake's Small +12, Lizard's Large +4. Total 78.
+- FHR: Jade Large +8, Lizard's Large +8, Small of Balance +5. Total **21**.
+- Resists: Ruby Large fire 15, Crimson Small fire 5, Azure Small cold 5, Jade Large poison 11, Beryl Small poison 5 (also adds 7-12 cold damage).
+- Other: Ruby Large +3 Dex, Small of Strength +2 Str, Small of Fortune 4% and Small of Good Luck 6% MF, Small of Inertia FRW 3.
+
+## Computed values (check against the in-game sheet)
+- **FCR 95** = Spirit 25 + Splendor 20 + Belt 20 + Tiara 10 + two rings 20. Normal Spells row: on 63, **next 105 (10 short)**. Blizzard and Ice Blast use this row.
+- **FHR 83** = Spirit 25 + Smoke 20 + Belt 17 + charms 21. Sorceress row: on 60, **next 86 (3 short)**.
+- **FBR 20** (Splendor): on 15, next 27. Visceratuant on the switch would give 30.
+- Run/walk 23 (Wyrmhide 20 + charm 3). Rite of Passage is gone, so "cannot be frozen" is gone too.
+- **Resists, raw gear + charms (before the Hell penalty)**: fire 151, cold **101**, lightning 109, poison 133 (cap 75).
+  - The level 71 sheet in Nightmare read 165 / 120 / 129 / 138. Cold is down 19, lightning 20, fire 14, poison 5 after the boots, ring and offhand changes.
+  - The level 77 sheet in Hell read 75 / 70 / 75 / 75. If the Hell penalty is 50 (my inference from that sheet, not in `data/`), cold is now about **51, 24 under the cap**, lightning 59, fire 101, poison 83. Needs the in-game panel to confirm.
 
 ## Mercenary
-Ahsab, Act 2 Desert Guard, **level 77** (merc screen 2026-10-27): life 1530, Str ~208, Dex ~174 (partly hidden), resists in Hell fire 69 / cold 49 / lightning 49 / poison 49 (cap 75). Other stats and gear below are from level 59 unless noted.
-- Weapon: **Insight Ogre Axe** (Ral Tir Tal Sol, 4os full, **ethereal**, ilvl 65, seen 2026-10-27): two-hand 153-761, req Str 185 / Dex 65 / lvl 45, Meditation lvl 12 (was 17 on the Bill), 35% FCR, +237% ED, +9 min dmg, 211% AR, fire 5-30, poison 75/5s, 16% crit, +12 all attributes, +2 mana per kill, 23% MF, splash. **Durability 65/100 and cannot be repaired.** Replaced the Insight Bill (avg 160 to avg 457).
-- Helm: rare Ghoul Hood Full Helm, 2 sockets (contents not seen), def 23, 4% life leech, all res +5, +1 life per kill. Dur 29/30.
-- Body: **Boneflesh** Plate Mail (unique), def 231, 10% level 15 Bone Armor when struck, +235 AR, 5% life leech, 25% open wounds, +32 OW dps, +112% ED. Dur 36/60.
-- Belt: **Sigon's Wrap** (set), def 127, +20 life, fire res 20, +118 def (by level), 10% life leech. Dur 14/24.
-- Boots: **Sigon's Sabot** (set, ethereal Greaves), def 17, FRW 20, cold res 40, +50 AR, 10% life leech. Dur 20/24.
-- Gloves: golden gauntlets seen, tooltip not seen. Two Sigon's pieces worn (Wrap + Sabot).
-- **Life leech from gear: 29%** (helm 4 + Boneflesh 5 + Wrap 10 + Sabot 10). Weapon has none.
+Ahsab, Act 2 Desert Guard. Merc level is not in the API (77 on 2026-10-27; API XP field 66,143,038). Gear rebuilt since 10-27: Boneflesh, the Sigon's pieces and the Ghoul Hood are gone.
+- Weapon: **Insight** Ogre Axe (Ral Tir Tal Sol, 4os full, **ethereal**, ilvl 65): Meditation 12, 35% FCR, +9 min dmg, +237% ED, 211% AR, fire 5-30, poison 75/5s, 16% crit, +12 all attributes, +2 mana per kill, 23% MF, splash. Durability not in the API (65/100 on 10-27, cannot be repaired).
+- Helm: rare **War Hat** (ilvl 84): FHR 17, 12% AR, 5% life leech, 11% deadly strike, +167% ED, 9% MF, +5 light radius.
+- Body: **Rattlecage** Gothic Plate (unique): +79% ED, +143 AR, 25% crushing blow, hit causes monster to flee, +200 def.
+- Belt: rare **Mithril Coil** (ilvl 88): FHR 24, +61% ED, +14 Str, +31 life, cold res 30, lightning res 19.
+- Gloves: rare **Chain Gloves** (ilvl 67): 10% IAS, +45% ED, +99 AR, 3% life leech, poison length -25%.
+- Boots: **Infernostride** Demonhide Boots (unique): 18% level 16 Blaze when struck, FRW 30, adds 24-66 fire, +136% ED, +5 max fire res, fire res 30, 49% gold.
+- **Merc FHR 41** (War Hat 17 + Mithril Coil 24). Desert Guard row: on 30, **next 42 (1 short)**.
+- **Merc life leech from gear: 8%** (War Hat 5 + Gloves 3), down from 29%. Insight has none.
 - Old Bruks' Ahsab (level 59, Insight partizan) is dead state, see `handoffs/2026-10-24-old-bruks.md`.
 
 ## Breakpoints (Sorceress, verified against `data/Breakpoints.md`)
 - FCR Normal Spells (Blizzard, Ice Blast, everything but CL/FO): 0 / 9 / 20 / 37 / 63 / 105 / 200
 - FCR Slow Spells (Chain Lightning, Frozen Orb only): 0 / 7 / 15 / 23 / 35 / 52 / 78 / 117 / 194
-- FHR: 0 / 5 / 9 / 14 / 20 / 30 / 42 / 60 / 86 / 142 / 280
+- FHR (Sorceress and Desert Guard rows are identical): 0 / 5 / 9 / 14 / 20 / 30 / 42 / 60 / 86 / 142 / 280
 - FBR: 0 / 7 / 15 / 27 / 48 / 86 / 200
 - The earlier "48 FCR" target came from the Necro/Paladin table. Ignore it.
 
 ## Rules the player has corrected me on
-- Runeword items (Stealth, Spirit, Ancients' Pledge, Insight) have every socket filled. Never suggest gems or sockets in them.
+- Runeword items (Spirit, Splendor, Smoke, Insight) have every socket filled. Never suggest gems or sockets in them.
 - Before suggesting a slot change, check what is in the slot and what is lost.
 - Check breakpoints against the sorc table, not other classes.
 - When comparing merc damage, account for merc level/stat changes, not only the weapon.

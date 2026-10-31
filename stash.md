@@ -5,28 +5,7 @@ Account **lampinen91** — hardcore ladder. Exported 2026-10-27 19:41:59Z. 129 i
 
 ## Changes since last import
 
-- - Normal Matriarchal Bow
-- + Fal
-- + Lum
-- + Magic Shaman's Amulet of the Titan (Amulet)
-- + Normal Ancestral Trial Map x2
-- + Normal Cryptic Axe
-- + Normal Sanatorium Map
-- + Set Arcanna's Head (Skull Cap)
-- + Set Iratha's Cuff (Light Gauntlets)
-- + Um
-- ~ Dol: 2 -> 3
-- ~ Flawless Amethyst: 13 -> 14
-- ~ Flawless Diamond: 21 -> 28
-- ~ Flawless Emerald: 21 -> 23
-- ~ Flawless Sapphire: 10 -> 13
-- ~ Flawless Skull: 16 -> 18
-- ~ Flawless Topaz: 15 -> 20
-- ~ Ith: 2 -> 3
-- ~ Nef: 2 -> 3
-- ~ Ral: 7 -> 9
-- ~ Shael: 7 -> 9
-- ~ Sol: 5 -> 6
+No changes.
 
 ## Runes
 
