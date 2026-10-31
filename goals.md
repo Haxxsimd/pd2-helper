@@ -23,7 +23,12 @@ Last updated: 2026-10-31 (end of session: MF set, evaluations, stash re-import).
 - Right-hand switch empty, Visceratuant (+1 sorc skills) in the left-hand switch. Eagle Gyre is no longer on the character.
 - Merc fully re-geared (Rattlecage, Infernostride, War Hat, Mithril Coil, Chain Gloves).
 
-## Stash notes (2026-10-31 06:25 export, 184 items)
+## Stash notes (2026-10-31 23:40 export, 114 changes vs the 09:05 import)
+- Gone and not reported (check before assuming): Ancients' Pledge, Sigon's Guard / Sabot / Shelter / Wrap (one Wrap is back as a new entry), Rixot's Keen, Lum (1 to 0), 2 Rare Battle Staves, Quarterstaff, rare Field Plate / Mage Plate / Ring Mail and more.
+- Added: a Spirit Crystal Sword runeword (spare, in stash), Vipermagi, Rattlecage, Visceratuant, Mage Slayer, Steelclash, Waterwalk, The Minotaur, Demon Limb, several sets (Cathan's, Haemosu's, Naj's Circlet, Sazabi's, Immortal King's Forge and more), Larzuk's Puzzlepiece.
+- Runes now: El 4, Eld 4, Tir 7, Nef 1, Eth 6, Ith 6, Tal 6, Ral 2, Ort 6, Thul 1, Amn 4, Sol 1, Shael 3, Dol 2, Hel 2, Io 2, Ko 1, Fal 2, Pul 1, Um 1, Mal 1. Big drops: Ort 14 to 6, Nef 4 to 1, Thul 4 to 1, Lum 1 to 0; gems down a lot (flawless stacks halved or worse). The player is crafting or cubing; ask what was made.
+
+## Older stash notes (2026-10-31 06:25 export, 184 items)
 - Imported. Found in the stash: Ancients' Pledge, Rite of Passage, Grim Hold (rare ring ilvl 64), Dread Emblem (rare amulet, +2 cold), Boneflesh, Sigon's Wrap x2 / Sabot / Guard / Shelter, Tempest (unique Glowing Orb: +1 all skills, FCR 30, +144 mana, level 16 Energy Shield aura).
 - Infernostride left the stash (now on Ahsab). Not found in the stash and not on the character: Ring of the Apprentice, Eagle Gyre, Ghoul Hood.
 - Runes since 10-27: Ral 9 to 1, Shael 9 to 2, Thul 8 to 3, Sol 6 to 2, El 5 to 2, Amn 4 to 2, Hel 5 to 2, Eth 8 to 4 (Splendor used Eth + Lum); Ort 5 to 10, Io 1 to 3, Nef 3 to 4. Gems went up a lot.
@@ -31,7 +36,7 @@ Last updated: 2026-10-31 (end of session: MF set, evaluations, stash re-import).
 
 ## Evaluated 2026-10-31 (no action needed unless noted)
 - **Skin of the Vipermagi** (found, in inventory): +1 all skills, FCR 30, all res +21. Not a straight swap for Smoke: resists fall 29 each (cold to about 7). Worth it only if FCR and resist can be rebalanced elsewhere (surplus 30 FCR frees ring/belt slots).
-- **Memory** (Lum Io Sol Eth): runes on hand, **no 4os staff base** (needs one). +4 all skills, FCR 33, but two-handed (loses Splendor).
+- **Memory** (Lum Io Sol Eth): no longer makeable after the 23:40 export (Lum 0, Sol 1), and it still needs a 4os staff. +4 all skills, FCR 33, but two-handed (loses Splendor).
 - **Duress** (Shael Um Thul): makeable, not an upgrade over Smoke (-35 on fire/lightning/poison, +20 FHR).
 - Rejected: Tal Rasha's Lidless Eye (set piece, no +all skills), Loath Song (lightning orb), Glyph Visor (no FCR, Cruel Horn stays), eth Mancatcher (Ral+Amn socketed, no runeword fits), Skull Mangler (WW barb idea, not Bruks).
 - Reference builds saved in `guides/` (Hiim Blizzard S14 and five more). Skull Collector + 6 cold facets is the aspirational weapon.
