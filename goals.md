@@ -20,9 +20,11 @@ Last updated: 2026-10-31 (live API pull, level 84). Reset after the first Bruks 
 - Right-hand switch empty, Visceratuant (+1 sorc skills) in the left-hand switch. Eagle Gyre is no longer on the character.
 - Merc fully re-geared (Rattlecage, Infernostride, War Hat, Mithril Coil, Chain Gloves).
 
-## Stash notes
-- No new stash export was found on 2026-10-31 (import ran, 0 changes against the 10-27 19:41 export). Items equipped or moved since then are not reflected in `stash.md`. Re-export from PD2 Trader (hardcore, ladder) and run `/update stash`.
-- Not in the character data and not reported: Ancients' Pledge, Grim Hold, Ring of the Apprentice, Rite of Passage, Eagle Gyre, Boneflesh, Sigon's Wrap and Sabot, Ghoul Hood. They may be in the stash, sold or traded.
+## Stash notes (2026-10-31 06:25 export, 184 items)
+- Imported. Found in the stash: Ancients' Pledge, Rite of Passage, Grim Hold (rare ring ilvl 64), Dread Emblem (rare amulet, +2 cold), Boneflesh, Sigon's Wrap x2 / Sabot / Guard / Shelter, Tempest (unique Glowing Orb: +1 all skills, FCR 30, +144 mana, level 16 Energy Shield aura).
+- Infernostride left the stash (now on Ahsab). Not found in the stash and not on the character: Ring of the Apprentice, Eagle Gyre, Ghoul Hood.
+- Runes since 10-27: Ral 9 to 1, Shael 9 to 2, Thul 8 to 3, Sol 6 to 2, El 5 to 2, Amn 4 to 2, Hel 5 to 2, Eth 8 to 4 (Splendor used Eth + Lum); Ort 5 to 10, Io 1 to 3, Nef 3 to 4. Gems went up a lot.
+- Magic Gold Maiden Javelins x60 and Rare Heavy Bolts x161 are stack items; ignore for sorc.
 
 ## Plans
 
