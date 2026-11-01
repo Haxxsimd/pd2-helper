@@ -10,5 +10,6 @@ Saved reference builds. None is Bruks' build; compare against `character.md` and
 | `armory-ahimsa-a.md` | armory/builds/6989290be097d9a32509a905 | Lightning/Nova (Charged Bolt, Thunder Storm) sorc, level 97 |
 | `armory-babyboots-nova.md` | armory/builds/68531b80872cdd8e9461fb1e | Lightning/Nova sorc, level 96 |
 | `character-funnelqueen.md` | projectdiablo2.com/character/Funnelqueen | Frost Nova / Shiver Armor / Cold Mastery sorc, level 95, Teleport 19, softcore non-ladder, live snapshot (gear may have changed) |
+| `ww-barb-s14.md` | Google Doc by Harrype, v2.4 | Whirlwind Barbarian guide S14 (not a sorc build; for the WW barb idea) |
 
 Armory build URLs are `https://www.projectdiablo2.com/armory/builds/<id>`; the data comes from `https://api.projectdiablo2.com/game/build/<id>`.
