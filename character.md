@@ -36,7 +36,7 @@ Last updated: 2026-10-31 (MF set noted at the end of the session) from the live 
 | Boots | **Ghoul Stalker** rare Heavy Boots (corrupted, ilvl 81, 10/14). **New 2026-11-01** | FRW 30, +178% ED def, 83% slower stamina drain, cold res 23, fire res 39, +93% gold, 23% MF |
 | Ring 1 (left) | rare Ring (ilvl 81) | 10% level 3 Nova when struck, FCR 10, +75 AR, +7 Str, lightning res 30, cold/fire/poison res 3 |
 | Ring 2 (right) | rare Ring (corrupted, ilvl 68, req lvl 59) | FCR 10, +94 AR, +6 Dex, +10 Vit (corrupted), replenish life 16, all res +12. **Replaces Grim Hold** and Ring of the Apprentice |
-| Switch | **Visceratuant** Defender (corrupted unique, 0/1 sockets) in the left-hand switch slot | +1 sorc skills, FBR 30, 30% block, +9% lightning skill damage, +116% ED, attacker takes lightning 47. Right-hand switch slot is empty (Eagle Gyre is no longer on the character) |
+| Switch (weapon II) | Right hand: **Tal Rasha's Lidless Eye** Swirling Crystal (set piece, 1 of 5 worn, no set bonus). Left hand: **Splendor** Kite Shield (Eth Lum, 2os full, from API 2026-11-01) | Lidless Eye: FCR 30, +2-3 Cold/Lightning/Fire Mastery, +10 energy, +57 life, +77 mana (values from `data/Sets.md`). Splendor: +1 all skills, FCR 20, FBR 20, +93% ED, +10 energy, mana regen 20%, +17% max durability. Visceratuant is no longer in the switch slot |
 - **Life leech from gear: 15%** (Tiara 8 + Spirit 7), confirmed by the panel. No mana leech.
 
 ### Charms (all in inventory, all count)
