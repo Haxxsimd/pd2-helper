@@ -1,9 +1,15 @@
 # Goals
 
-Active character: **KalasKulan {LLM}, Barbarian level 68** (`character.md`). Bruks (second) died 2026-11-02; its goals and plans are in git (`git show ab490b9^:goals.md`) and `handoffs/2026-11-02-bruks-2-dead.md`.
-Last updated: 2026-11-02.
+Active character: **KalasKulan {LLM}, Barbarian level 81, Hell** (`character.md`). Bruks (second) died 2026-11-02; its goals and plans are in git (`git show ab490b9^:goals.md`) and `handoffs/2026-11-02-bruks-2-dead.md`.
+Last updated: 2026-11-02 18:53.
 
-## Open items (priority order)
+## Current (level 81, Hell)
+- **Hell resists:** fire 42 (-33), cold 28 (-47), poison 39 (-36), lightning 66 (-9). Top HC priority.
+- **Life leech 4%.**
+- **Fortitude (armor)**: El Sol Dol **Lo**. Have El 6, Sol 8, Dol 6, **no Lo** (cube: 2 Ohm + key, no Ohm either; trade for it). PD2 armor version: +200% ED def, +250-300% ED, life +1-1.5/clvl (about +121 at 81), all res +25-30, replenish life +20, phys DR 7, 12% damage to mana, +4% max lightning res, 25% FCR. Base in stash: **Archon Plate superior 4os** (ilvl 81, 410-524 def, Str 103) is best; Dusk Shroud 4os and Ancient Armor 4os are weaker. Before swapping the body armor, read what is worn now and its FHR (FHR 71 sits on 48; losing more than 23 FHR drops below it).
+- **Merc weapon**: Insight Colossus Voulge (207% ED, +20 all attributes, 21% CS, level 13 Meditation) is in stash; merc Str 195 vs Colossus Voulge Str 210 (`data/Item_Bases.md`; player reads 205 in game). Options in the 2026-11-02 reply: +Str on merc gear, or a 4os eth Thresher (Str 142, Dex 108) Insight. Thresher max sockets is 5, so Larzuk gives 5; Puzzlepiece gives 4 at 1/3, Ral+Amn+Perfect Amethyst at 1/6.
+
+## Older open items (from level 68, Nightmare; some may be done)
 0. **Spend 69 unspent skill points** (2H phys WW, budget half-IK; plan from the JuxtAPoser S14 video screenshots, read from blue skill levels so base points are approximate). Priority order:
    1. Whirlwind chain, 23 points (Whirlwind 20 + 3 combat-tree prerequisites at 1 each).
    2. Two-Hand Mastery 20 (about 40% splash).
@@ -20,8 +26,12 @@ Last updated: 2026-11-02.
 7. **Unknown, ask the player:** hardcore or softcore (the player says HC ladder), difficulty target (levels 70-80 is the stated goal), Pratham's act and gear.
 8. **Durability:** Storm Wrap 23/48, Skull Mangler is ethereal and cannot be repaired (99/120).
 
-## Stash notes (stash.md is stale for the barb)
-- No new export since 2026-10-31 22:40, so `stash.md` still lists items now worn by the barb: Skull Mangler (War Club rare 86), Storm Wrap (Field Plate rare 88), Raven Wing (amulet rare 81), Order Spiral (ring rare 81), Immortal King's Will, Forge, Detail, Pillar. Re-export from PD2 Trader to refresh.
+## Stash notes (2026-11-02 17:52 export, 247 items)
+- Imported. Runes: El 6, Eld 6, Tir 7, Nef 4, Eth 5, Ith 5, Tal 5, Ral 6, Ort 12, Thul 8, Amn 9, Sol 8, Shael 6, Dol 6, Hel 4, Io 4, Lum 4, Ko 3, Fal 2, Lem 1, Pul 1, Um 1, Mal 1, Ist 2. Larzuk's Puzzlepiece 1, Worldstone Shard 6.
+- Insight bases: Thresher eth ilvl 85 0os, Thresher superior +19% ED ilvl 81 0os, Thresher 5os ilvl 81 (5 sockets, cannot hold Insight), Colossus Voulge ilvl 81 0os (max 4 sockets, so Larzuk gives exactly 4).
+- New: Seraph's Hymn, Nagelring, 2 Snowclash, Natalya's Soul, Chromatic Circlet of Haste (all res +23, 20% FRW), rare Ogre Maul (+2 Barb, 369% ED, 40% IAS, 9% mana leech, 20% CB, Req -15%).
+
+## Stash notes (older)
 - Items worn by Bruks at death (Spirit FCR 32 sword, Ancients' Pledge, Splendor, Lidless Eye, Tal Rasha's Fine-Spun Cloth, charms) are lost with the character.
 
 ## Stash notes (2026-10-31 23:40 export, 114 changes vs the 09:05 import)

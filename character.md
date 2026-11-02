@@ -1,19 +1,20 @@
 # KalasKulan {LLM} — Barbarian (Whirlwind), active character
 
 Active since 2026-11-02, after the second Bruks (HC ladder Blizzard Sorceress, level 88) died. Bruks' last sheet is in git: `git show ab490b9^:character.md`. Old sheets before that are in history too (commit a1deca3 and earlier).
-Last updated: 2026-11-02 from the player's in-game screenshots (panel, ctrl-panel, gear tooltips). Level 68, **Nightmare**, in Rogue Encampment. Hardcore/ladder status not stated; ask the player. Same account lampinen91 (items match the stash export), not confirmed.
+Last updated: 2026-11-02 18:53 from in-game screenshots (panel, ctrl-panel, merc panel). **HC ladder** (export flags confirm), account lampinen91. Level 81, **Hell**, in Rogue Encampment.
 
-## Stats (panel, 2026-11-02)
-- **Level 68**, XP 249,404,592 (5.00% into the level, next 261,129,853). Character gold 53,013. Stash gold 11,652,506.
-- Str 187, Dex 60, Vit 255, Energy 10. Life 1276, mana 186, stamina 514.
-- Attack damage 1193-1969. **Whirlwind damage 1527-2521.** Attack rating 819, **Whirlwind attack rating 2293**. Defense 1107.
-- Resists (Nightmare, cap 75): fire 60, cold **27**, lightning 59, poison 79 (4 over). Poison length 140%, cold length 50%, curse res 0.
-- Damage reduction: physical 0 flat / 8%, magic 8 flat / 0%.
-- **FHR 49** (Barbarian row 0 / 7 / 15 / 27 / **48** / 86 / 200, on 48, next 86). FRW 40. IAS 40 shown, but Whirlwind ignores IAS (`IAS (frames): 0 (6)` in the panel). FCR 0, FBR 0.
-- Life leech 17, mana leech 14, crushing blow 20%, open wounds 170 damage (0% chance), MF 84, gold find 43. No HP or MP per kill.
-- **Skills (screenshots 2026-11-02): 69 skill choices unspent, no points visible in the Warcries, Combat Masteries or Combat Skills tabs.** Whirlwind, Two-Hand Mastery, Battle Command and the rest are not allocated yet (gear +skills only). Target allocation is in `goals.md`. Life read 1179 in these shots (panel earlier showed 1276). Player reports about 6.5k Whirlwind damage output (2026-11-02, with the skills unallocated).
+## Stats (panel, 2026-11-02 18:53)
+- **Level 81**, XP 768,516,264 (next 809,986,056). Stash gold 12,830,466.
+- Str 205, Dex 118, Vit 260, Energy 10. Life 1427, mana 254, stamina 851.
+- Attack damage 1138-5954. **Whirlwind damage 1384-7233.** Attack rating 3791, **Whirlwind attack rating 6333**. Defense 3099.
+- Resists (**Hell**, cap 75): fire **42**, cold **28**, lightning 66, poison **39**. Cold length 50%, poison length 200%, curse res 0.
+- Damage reduction: physical 21 flat / 0%, magic 0. Attacker takes damage 929. Physical pierce 10%.
+- **FHR 71** (Barbarian row 0 / 7 / 15 / 27 / **48** / 86 / 200: on 48, next 86 needs +15). FRW 56. IAS 88 (Whirlwind ignores it). FCR 0.
+- Crushing blow 70%, deadly strike 26%, open wounds 27% / +743. **Life leech 4**, mana leech 5. MF 61, gold find 0.
+- Skills: the 69-point plan in `goals.md` was made at level 68; current allocation not re-read.
+- Base damage 2H 182-948 (weapon changed since level 68; the holding sprite looks like a long polearm/spear).
 
-## Gear (screenshots 2026-11-02)
+## Gear (screenshots 2026-11-02 at level 68, STALE: the ctrl-panel at level 81 shows different leech, FHR, defense and base damage, so several slots have changed. Re-read gear before any slot advice)
 | Slot | Item | Key stats |
 |---|---|---|
 | Weapon I | **Skull Mangler** eth rare War Club (corrupted, ilvl 86, 99/120, 5 sockets, Str 114, level 48) | +2 Barbarian skills, +10% IAS, +310% ED, +108 AR, 9% mana leech, 20% crushing blow, +50% damage to undead, splash, range +4, 2H damage 352-578. The 5 sockets look empty in the icon; contents not read |
@@ -31,12 +32,13 @@ Last updated: 2026-11-02 from the player's in-game screenshots (panel, ctrl-pane
 - Inventory: the cube, two tomes (60 and 73 scrolls), a sword and a horn base, runes, charms and potions. Not read in detail.
 
 ## Mercenary
-Name **Pratham** (portrait in the screenshots). Act, level, aura and gear not shown. Ask the player.
+**Pratham**, level 81 (panel 2026-11-02 18:53). Life 1735, **Str 195**, Dex 160 (both blue, boosted by gear), damage 510-1563, defense 7141. Resists fire 75, cold 73, lightning 73, poison 73.
+Wears a polearm (not the Insight Colossus Voulge, which is in stash tab Shared 1), helm, armor, gloves, belt, boots; item names not read. Act and aura not confirmed.
 
 ## Gaps
-- **Resists under cap in Nightmare:** fire -15, cold **-48**, lightning -16. Poison 79 is over. The full IK set gives all res +50, which would close them.
-- **FHR 49** is on the 48 breakpoint (the WW guide wants 27-48). Next is 86.
-- Mana 186 is low for Whirlwind; the 14% mana leech carries it.
+- **Resists under cap in Hell:** fire **-33**, cold **-47**, poison **-36**, lightning -9.
+- **Life leech 4%** (was 17% at level 68).
+- **FHR 71**, on 48; next breakpoint 86 needs +15.
 
 ## Reference
 - Saved guides: `guides/ww-barb-s14.md` (Harrype v2.4), `guides/ww-barb-youtube-s14.md` (budget 2H IK and dual-wield bleed).
