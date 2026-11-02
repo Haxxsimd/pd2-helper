@@ -1,5 +1,7 @@
 # Goals
 
+**Bruks (second) died 2026-11-02 at level 88, tier 1 maps, magic resistant Hierophants.** The open items below are for the dead character. See `handoffs/2026-11-02-bruks-2-dead.md` for what carries over to the next character.
+
 Last updated: 2026-11-01 (level 87 panel, new gloves and boots, surplus resists). Reset after the first Bruks died; old goals are in git history.
 
 ## Open items (priority order)

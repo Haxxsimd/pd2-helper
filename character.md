@@ -1,4 +1,6 @@
-# Bruks — HC Ladder Blizzard Sorceress (second Bruks)
+# Bruks — HC Ladder Blizzard Sorceress (second Bruks) — **DEAD (2026-11-02, level 88)**
+
+**Died 2026-11-02 at level 88 doing tier 1 maps, killed by magic resistant Hierophants** (player report; API `is_dead: true`, level 88, XP 1,363,934,878). Everything below is the last live state (level 87 panel) and is history. Equipped gear, charms and the character's inventory are assumed lost with the character; the shared stash is not. Merc Ahsab's status is not known.
 
 Account lampinen91. Replaces the first Bruks (HC ladder, level 65, Nightmare), which died. Older sheets (levels 70/71/77) and old gear are in git history (commit a1deca3 and earlier).
 Last updated: 2026-10-31 (MF set noted at the end of the session) from the live PD2 API (`https://api.projectdiablo2.com/game/character/bruks`, public, no login), then level 85 and 86 and the in-game panel (player screenshots, 2026-11-01). HC ladder, alive.
