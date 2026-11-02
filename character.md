@@ -17,7 +17,8 @@ Last updated: 2026-11-02 18:53 from in-game screenshots (panel, ctrl-panel, merc
 ## Gear (screenshots 2026-11-02 at level 68, STALE: the ctrl-panel at level 81 shows different leech, FHR, defense and base damage, so several slots have changed. Re-read gear before any slot advice)
 | Slot | Item | Key stats |
 |---|---|---|
-| Weapon I | **Skull Mangler** eth rare War Club (corrupted, ilvl 86, 99/120, 5 sockets, Str 114, level 48) | +2 Barbarian skills, +10% IAS, +310% ED, +108 AR, 9% mana leech, 20% crushing blow, +50% damage to undead, splash, range +4, 2H damage 352-578. The 5 sockets look empty in the icon; contents not read |
+| Weapon I (NOW, 2026-11-02 level 81) | **Steel Pillar** unique War Pike, corrupted (-10% enemy phys res), 2 sockets (jewels, not read), durability 51/75, Str 165, Dex 106, level 69, speed 20, range 4 | 2H 169-935, +314% ED, +12 max, 25% IAS, 7% FHR, -20% target def, 40% CB, 26% DS, 130% ED def, splash |
+| Weapon I (old) | **Skull Mangler**, upgraded to eth rare Ogre Maul, now in stash Shared 4 and nearly broken (eth: only Zod + Perfect Skull repairs it; no Zod owned). Was eth rare War Club (corrupted, ilvl 86, 99/120, 5 sockets, Str 114, level 48) | +2 Barbarian skills, +10% IAS, +310% ED, +108 AR, 9% mana leech, 20% crushing blow, +50% damage to undead, splash, range +4, 2H damage 352-578. The 5 sockets look empty in the icon; contents not read |
 | Weapon II | none seen (the right-hand slot is red, the main weapon is two-handed) | |
 | Helm | **Immortal King's Will** Avenger Guard (set, ilvl?, 45/55, Str 65, level 47, 2 sockets) | +2 Warcries, +125 def, 43% gold, 29% MF, +4 light radius, phys damage taken -8% (3 items) |
 | Amulet | **Raven Wing** rare Amulet (ilvl 81, level 40) | +1 Necromancer skills (useless), 5% mana leech, +38 life, all res +12, magic damage taken -8, 14% MF |
