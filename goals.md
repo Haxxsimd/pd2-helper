@@ -4,13 +4,14 @@ Active character: **KalasKulan {LLM}, Barbarian level 68** (`character.md`). Bru
 Last updated: 2026-11-02.
 
 ## Open items (priority order)
+0. **Spend 69 unspent skill points.** Target (2H phys WW, Harrype v2.4 + video guide): Whirlwind 20 (23 points with combat-tree prerequisites), Two-Hand Mastery 20, Battle Command 20, Increased Speed max, 1 each in Combat Reflexes, Iron Skin, Natural Resistance, Battle Orders 1, Grim Ward 0-1, Deep Wounds 1, Leap 0-1; spare into Iron Skin. Order: 1 Whirlwind, finish Two-Hand Mastery, then max Whirlwind. Verify against PD2 skill tables before respeccing anything.
 1. **Resists:** cold 27 (-48), fire 60 (-15), lightning 59 (-16) in Nightmare. Poison 79 is fine. Fix with resist gear or charms before Hell.
 2. **Complete the Immortal King set (4 of 6):** needs Stone Crusher (Str 225, level 76) and Soul Cage. Full set gives +3 Barbarian skills, +100% ED, +20% splash, +150 life, all res +50.
 3. **Amulet slot:** Raven Wing gives +1 Necromancer skills (no use). **Seraph's Hymn** (+2 all skills, +80-120% damage to demons and undead, level 65) is in the stash. Compare before swapping: the Hymn has no leech, life or res, Raven Wing has 5% mana leech, +38 life, all res +12.
 4. **Skull Mangler sockets:** 5 sockets, apparently empty, corrupted so they cannot be changed. Decide on gems, jewels or runes (check `data/` for PD2 values; not a runeword).
 5. **Mana 186** and **life 1276**: Vit 255. Leech is 17% life, 14% mana. Stat plan from the video guide: enough Str/Dex for gear, about 40 points to Vit, rest Str.
 6. **Mercenary** (Pratham): not seen. Guide recommends Act 2 Defiance with Templar's Might and Pride for HC.
-7. **Unknown, ask the player:** hardcore or softcore, skill points, difficulty target (levels 70-80 is the stated goal), Pratham's act and gear.
+7. **Unknown, ask the player:** hardcore or softcore (the player says HC ladder), difficulty target (levels 70-80 is the stated goal), Pratham's act and gear.
 8. **Durability:** Storm Wrap 23/48, Skull Mangler is ethereal and cannot be repaired (99/120).
 
 ## Stash notes (stash.md is stale for the barb)
