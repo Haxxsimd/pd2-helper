@@ -4,7 +4,13 @@ Active character: **KalasKulan {LLM}, Barbarian level 68** (`character.md`). Bru
 Last updated: 2026-11-02.
 
 ## Open items (priority order)
-0. **Spend 69 unspent skill points.** Target (2H phys WW, Harrype v2.4 + video guide): Whirlwind 20 (23 points with combat-tree prerequisites), Two-Hand Mastery 20, Battle Command 20, Increased Speed max, 1 each in Combat Reflexes, Iron Skin, Natural Resistance, Battle Orders 1, Grim Ward 0-1, Deep Wounds 1, Leap 0-1; spare into Iron Skin. Order: 1 Whirlwind, finish Two-Hand Mastery, then max Whirlwind. Verify against PD2 skill tables before respeccing anything.
+0. **Spend 69 unspent skill points** (2H phys WW, budget half-IK; plan from the JuxtAPoser S14 video screenshots, read from blue skill levels so base points are approximate). Priority order:
+   1. Whirlwind chain, 23 points (Whirlwind 20 + 3 combat-tree prerequisites at 1 each).
+   2. Two-Hand Mastery 20 (about 40% splash).
+   3. Battle Command chain, 23 points (Battle Command 20 + 3 Warcries prerequisites at 1 each, including Battle Orders for life and mana). This is 66 spent.
+   4. Remaining 3: 1 each in Natural Resistance, Iron Skin, Combat Reflexes.
+   5. Increased Speed last, as levels come in (walk/run speed only, no effect on Whirlwind).
+   Check in-game: confirm icon-to-skill mapping by hover (one mastery showed 18 and Iron Skin looked unallocated in the video), then read the real Whirlwind and Battle Command levels. Video gear gives far more +skills than this character (about +26 vs about +4 on the Combat Skills tab), yet the player reports about 6.5k Whirlwind damage, the same as the video character, with lower skills.
 1. **Resists:** cold 27 (-48), fire 60 (-15), lightning 59 (-16) in Nightmare. Poison 79 is fine. Fix with resist gear or charms before Hell.
 2. **Complete the Immortal King set (4 of 6):** needs Stone Crusher (Str 225, level 76) and Soul Cage. Full set gives +3 Barbarian skills, +100% ED, +20% splash, +150 life, all res +50.
 3. **Amulet slot:** Raven Wing gives +1 Necromancer skills (no use). **Seraph's Hymn** (+2 all skills, +80-120% damage to demons and undead, level 65) is in the stash. Compare before swapping: the Hymn has no leech, life or res, Raven Wing has 5% mana leech, +38 life, all res +12.

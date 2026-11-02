@@ -11,7 +11,7 @@ Last updated: 2026-11-02 from the player's in-game screenshots (panel, ctrl-pane
 - Damage reduction: physical 0 flat / 8%, magic 8 flat / 0%.
 - **FHR 49** (Barbarian row 0 / 7 / 15 / 27 / **48** / 86 / 200, on 48, next 86). FRW 40. IAS 40 shown, but Whirlwind ignores IAS (`IAS (frames): 0 (6)` in the panel). FCR 0, FBR 0.
 - Life leech 17, mana leech 14, crushing blow 20%, open wounds 170 damage (0% chance), MF 84, gold find 43. No HP or MP per kill.
-- **Skills (screenshots 2026-11-02): 69 skill choices unspent, no points visible in the Warcries, Combat Masteries or Combat Skills tabs.** Whirlwind, Two-Hand Mastery, Battle Command and the rest are not allocated yet (gear +skills only). Target allocation is in `goals.md`. Life read 1179 in these shots (panel earlier showed 1276).
+- **Skills (screenshots 2026-11-02): 69 skill choices unspent, no points visible in the Warcries, Combat Masteries or Combat Skills tabs.** Whirlwind, Two-Hand Mastery, Battle Command and the rest are not allocated yet (gear +skills only). Target allocation is in `goals.md`. Life read 1179 in these shots (panel earlier showed 1276). Player reports about 6.5k Whirlwind damage output (2026-11-02, with the skills unallocated).
 
 ## Gear (screenshots 2026-11-02)
 | Slot | Item | Key stats |
