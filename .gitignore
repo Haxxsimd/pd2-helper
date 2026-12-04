@@ -1,3 +1,4 @@
 stash/
 *.log
 .env
+rag_db.sqlite

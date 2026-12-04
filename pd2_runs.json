@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2026-12-02T04:39:02",
+    "character": "barb",
+    "character_label": "Barbarian",
+    "activity": "t2",
+    "activity_label": "Map Tier 2 (T2)",
+    "duration_sec": 433.33,
+    "notes": "7-8 rares, nästan död till poison ormarna."
+  },
+  {
+    "timestamp": "2026-12-02T04:53:57",
+    "character": "barb",
+    "character_label": "Barbarian",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 185.76,
+    "notes": "2 wss några skit uniques"
+  },
+  {
+    "timestamp": "2026-12-02T06:11:34",
+    "character": "javazon",
+    "character_label": "Javazon",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 402.02,
+    "notes": "random rares"
+  },
+  {
+    "timestamp": "2026-12-02T06:24:19",
+    "character": "javazon",
+    "character_label": "Javazon",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 420.85,
+    "notes": "inget av värde. prövade treachery ist för tal rashas chest"
+  },
+  {
+    "timestamp": "2026-12-02T09:09:08",
+    "character": "javazon",
+    "character_label": "Javazon",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 304.21,
+    "notes": "sket i den multishot sög kuk"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:30",
+    "character": "javazon",
+    "character_label": "Javazon",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 320.32,
+    "notes": "inget kul"
+  },
+  {
+    "timestamp": "2026-12-03T04:53:20",
+    "character": "javazon",
+    "character_label": "Javazon",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 506.43,
+    "notes": "TRÖGT"
+  },
+  {
+    "timestamp": "2026-12-03T06:24:08",
+    "character": "barb",
+    "character_label": "Barbarian",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 141.55,
+    "notes": "UNIQ KRAKEN SHELL UNIQ HATCHET RARE AMU RING"
+  },
+  {
+    "timestamp": "2026-12-03T06:40:07",
+    "character": "barb",
+    "character_label": "Barbarian",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 254.02,
+    "notes": ""
+  },
+  {
+    "timestamp": "2026-12-03T06:46:03",
+    "character": "barb",
+    "character_label": "Barbarian",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 199.79,
+    "notes": "NADA"
+  },
+  {
+    "timestamp": "2026-12-03T14:51:44",
+    "character": "barb",
+    "character_label": "Barbarian",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 181.38,
+    "notes": ""
+  },
+  {
+    "timestamp": "2026-12-04T01:38:38",
+    "character": "sorceress",
+    "character_label": "Sorceress",
+    "activity": "cows",
+    "activity_label": "Cow Level",
+    "duration_sec": 135.04,
+    "notes": "sorc norm nova pumpade som fan"
+  }
+]

@@ -1,0 +1,328 @@
+# Combat Skills (Barbarian)
+
+Source: https://wiki.projectdiablo2.com/wiki/Combat_Skills_(Barbarian)
+
+This page lists Barbarian skills from the **Combat Skills** skill tree. Other Barbarian skills: Warcries, Combat Masteries, All Barbarian Skills
+
+Expand/Collapse All
+
+## Bash
+
+* **Description:** Powerful blow that has a chance to knock back enemies
+* **Required Level:** 1
+* **Required Skills:** None
+
+* **Knockback Chance**: 75%
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 50 | 75 | 100 | 125 | 150 | 175 | 200 | 225 | 250 | 275 | 300 | 325 | 350 | 375 | 400 | 425 | 450 | 475 | 500 | 525 | 550 | 575 | 600 | 625 | 650 | 675 | 700 | 725 | 750 | 775 | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1000 | 1025 | 1050 | 1075 | 1100 | 1125 | 1150 | 1175 | 1200 | 1225 | 1250 | 1275 | 1300 | 1325 | 1350 | 1375 | 1400 | 1425 | 1450 | 1475 | 1500 | 1525 |
+| Damage + | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| Attack Rating +% | 30 | 50 | 70 | 90 | 110 | 130 | 150 | 170 | 190 | 210 | 230 | 250 | 270 | 290 | 310 | 330 | 350 | 370 | 390 | 410 | 430 | 450 | 470 | 490 | 510 | 530 | 550 | 570 | 590 | 610 | 630 | 650 | 670 | 690 | 710 | 730 | 750 | 770 | 790 | 810 | 830 | 850 | 870 | 890 | 910 | 930 | 950 | 970 | 990 | 1010 | 1030 | 1050 | 1070 | 1090 | 1110 | 1130 | 1150 | 1170 | 1190 | 1210 |
+| Mana Cost | 2 | 2.25 | 2.5 | 2.75 | 3 | 3.25 | 3.5 | 3.75 | 4 | 4.25 | 4.5 | 4.75 | 5 | 5.25 | 5.5 | 5.75 | 6 | 6.25 | 6.5 | 6.75 | 7 | 7.25 | 7.5 | 7.75 | 8 | 8.25 | 8.5 | 8.75 | 9 | 9.25 | 9.5 | 9.75 | 10 | 10.25 | 10.5 | 10.75 | 11 | 11.25 | 11.5 | 11.75 | 12 | 12.25 | 12.5 | 12.75 | 13 | 13.25 | 13.5 | 13.75 | 14 | 14.25 | 14.5 | 14.75 | 15 | 15.25 | 15.5 | 15.75 | 16 | 16.25 | 16.5 | 16.75 |
+
+**Bash Receives Bonuses From:**
+
+* Stun: +20% Damage per Level
+* Concentrate: +20% Damage per Level
+
+Changelog
+
+|  |
+| --- |
+| **Undocumented Change:**   * Synergies increased from 18% to 20%   **Season 9:**   * Synergies increased from 15% to 18% * Base attack rating increased from 12% to 30% * Concentrate 10% attack rating synergy removed * Concentrate attack rating per level increased from 12% to 20%   **Season 7:**   * Damage per level increased from 18% to 25% * Stun synergy increased from 12% to 15% * Concentrate synergy increased from 10% to 15%   **Season 5:**   * Bash berserk synergy has been replaced with concentrate   **Season 4:**   * Bash 12% damage per level increased to 18% per level * Bash damage synergies increased from 10 to 12% * Bash attack rating is now 27% + 12% per level instead of 35% + 20%   **Season 2:**   * now gains 12% damage per level instead of 10%   **Season 1:**   * moved in the skill tree * 75% chance monster is put into FHR animation with knockback, otherwise no knockback * bonus attack rating increased to 35 + 20 per level (was 20 + 5) * damage bonus is now +10% per level (was +5%) * mana cost now scales per level * now also has Berserk as a synergy at 10%   **Vanilla Info** |
+
+## Double Swing
+
+* **Description:** When two weapons are equipped attacks two targets if possible, or one target twice
+* **Required Level:** 1
+* **Required Skills:** None
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 30 | 60 | 90 | 120 | 150 | 180 | 210 | 240 | 270 | 300 | 330 | 360 | 390 | 420 | 450 | 480 | 510 | 540 | 570 | 600 | 630 | 660 | 690 | 720 | 750 | 780 | 810 | 840 | 870 | 900 | 930 | 960 | 990 | 1020 | 1050 | 1080 | 1110 | 1140 | 1170 | 1200 | 1230 | 1260 | 1290 | 1320 | 1350 | 1380 | 1410 | 1440 | 1470 | 1500 | 1530 | 1560 | 1590 | 1620 | 1650 | 1680 | 1710 | 1740 | 1770 | 1800 |
+| Attack Rating +% | 20 | 35 | 50 | 65 | 80 | 95 | 110 | 125 | 140 | 155 | 170 | 185 | 200 | 215 | 230 | 245 | 260 | 275 | 290 | 305 | 320 | 335 | 350 | 365 | 380 | 395 | 410 | 425 | 440 | 455 | 470 | 485 | 500 | 515 | 530 | 545 | 560 | 575 | 590 | 605 | 620 | 635 | 650 | 665 | 680 | 695 | 710 | 725 | 740 | 755 | 770 | 785 | 800 | 815 | 830 | 845 | 860 | 875 | 890 | 905 |
+| Mana Cost | 0.5 | 0.625 | 0.75 | 0.875 | 1 | 1.125 | 1.25 | 1.375 | 1.5 | 1.625 | 1.75 | 1.875 | 2 | 2.125 | 2.25 | 2.375 | 2.5 | 2.625 | 2.75 | 2.875 | 3 | 3.125 | 3.25 | 3.375 | 3.5 | 3.625 | 3.75 | 3.875 | 4 | 4.125 | 4.25 | 4.375 | 4.5 | 4.625 | 4.75 | 4.875 | 5 | 5.125 | 5.25 | 5.375 | 5.5 | 5.625 | 5.75 | 5.875 | 6 | 6.125 | 6.25 | 6.375 | 6.5 | 6.625 | 6.75 | 6.875 | 7 | 7.125 | 7.25 | 7.375 | 7.5 | 7.625 | 7.75 | 7.875 |
+
+**Double Swing Receives Bonuses From:**
+
+* Frenzy: +20% Damage per Level
+* Stun: +20% Damage per Level
+
+Changelog
+
+|  |
+| --- |
+| **Season 11:**   * Base enhanced damage bonus increased from +25% to +30% * +25% enhanced damage per level increased to +30%   **Season 10:**   * Base Enhanced Damage bonus increased from 20% to 25% * Enhanced Damage bonus per level increased from +20% to +25% * Attack Rating bonus per level increased from +12% to +15%   **Season 9:**   * Synergies increased from 18% to 20%   **Season 7:**   * Synergies increased from 16% to 18%   **Season 5:**   * Double swing synergies increased from 12% to 16% * Double swing level 1 damage bonus increased from 18% to 20%   **Season 4:**   * Double swing frenzy synergy increased from 8% to 12% * Double swing now has stun as a 12% synergy * Double Swing damage starts at 20% now instead of 0% * Double swing damage per level increased from 14% to 18%   **Season 3:**   * Double swing is now a level 1 skill (it has swapped places with where frenzy previously was) * prerequisites reduced from 1 to 0 (no longer requires Frenzy) * Double swing now gains 14% enhanced damage per level * Double swing's frenzy synergy has been reduced from 14% per level to 8% per level * Double swing now cost 1 mana at level 1 instead of 4 * Double swing mana cost now increases by 0.25 per level from .5 * Double swings base attack rating reduced from 75% to 20% * Double swings attack rating per level reduced from 20% to 12%   **Season 1:**   * prerequisites changed (now requires Frenzy instead of Bash) * bonus attack rating increased to 75% + 20% per level (was 15% + 5%) * mana cost increased to 4 + 0.5 per level (was 1 - 0.125 per level with a minimum of 0) * synergy changed from Bash to Frenzy * synergy is now 14% (was 10%)   **Vanilla Info** |
+
+## Frenzy
+
+* **Description:** Allows you to swing two weapons at once. Each successful attack increases your overall speed. Requires you to equip two weapons.
+* **Required Level:** 6
+* **Required Skills:** Double Swing [1]
+
+* **Maximum Charges**: 5
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 25 | 50 | 75 | 100 | 125 | 150 | 175 | 200 | 225 | 250 | 275 | 300 | 325 | 350 | 375 | 400 | 425 | 450 | 475 | 500 | 525 | 550 | 575 | 600 | 625 | 650 | 675 | 700 | 725 | 750 | 775 | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1000 | 1025 | 1050 | 1075 | 1100 | 1125 | 1150 | 1175 | 1200 | 1225 | 1250 | 1275 | 1300 | 1325 | 1350 | 1375 | 1400 | 1425 | 1450 | 1475 | 1500 |
+| Attack Rating +% | 30 | 42 | 54 | 66 | 78 | 90 | 102 | 114 | 126 | 138 | 150 | 162 | 174 | 186 | 198 | 210 | 222 | 234 | 246 | 258 | 270 | 282 | 294 | 306 | 318 | 330 | 342 | 354 | 366 | 378 | 390 | 402 | 414 | 426 | 438 | 450 | 462 | 474 | 486 | 498 | 510 | 522 | 534 | 546 | 558 | 570 | 582 | 594 | 606 | 618 | 630 | 642 | 654 | 666 | 678 | 690 | 702 | 714 | 726 | 738 |
+| Mana Cost | 1 | 1 | 1.25 | 1.5 | 1.75 | 2 | 2.25 | 2.5 | 2.75 | 3 | 3.25 | 3.5 | 3.75 | 4 | 4.25 | 4.5 | 4.75 | 5 | 5.25 | 5.5 | 5.75 | 6 | 6.25 | 6.5 | 6.75 | 7 | 7.25 | 7.5 | 7.75 | 8 | 8.25 | 8.5 | 8.75 | 9 | 9.25 | 9.5 | 9.75 | 10 | 10.25 | 10.5 | 10.75 | 11 | 11.25 | 11.5 | 11.75 | 12 | 12.25 | 12.5 | 12.75 | 13 | 13.25 | 13.5 | 13.75 | 14 | 14.25 | 14.5 | 14.75 | 15 | 15.25 | 15.5 |
+|  | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| Frenzy Melee Splash Radius +% | 6 | 12 | 16 | 19 | 22 | 24 | 26 | 27 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 36 | 36 | 37 | 37 | 38 | 38 | 39 | 39 | 39 | 40 | 40 | 40 | 40 | 40 | 41 | 41 | 41 | 41 | 41 | 42 | 42 | 42 | 42 | 42 | 42 | 43 | 43 | 43 | 43 | 43 | 43 | 43 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 45 |
+| Attack Speed +% | 7 | 13 | 18 | 22 | 25 | 27 | 29 | 31 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 40 | 41 | 41 | 42 | 42 | 43 | 43 | 44 | 44 | 44 | 45 | 45 | 45 | 45 | 46 | 46 | 46 | 46 | 46 | 47 | 47 | 47 | 47 | 47 | 47 | 48 | 48 | 48 | 48 | 48 | 48 | 48 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 50 |
+| Movement Speed +% | 32 | 34 | 36 | 38 | 40 | 42 | 44 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 |
+
+| Hard Level | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Duration (seconds) | 15 | 17 | 19 | 21 | 23 | 25 | 27 | 29 | 31 | 33 | 35 | 37 | 39 | 41 | 43 | 45 | 47 | 49 | 51 | 53 | 55 |
+
+Melee Splash Radius has no effects in increments smaller than 20%.
+
+Attack Speed +%, Frenzy Melee Splash Radius +%, and Movement Speed +% above are the values at each Level when Maximum Charges are reached (5). See below for values at all 5 Charge levels:
+
+Frenzy Expanded Charges Table
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Charge 1 Melee Splash Radius +% | 1 | 2 | 3 | 3 | 4 | 4 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 9 |
+| Charge 2 Melee Splash Radius +% | 2 | 4 | 6 | 7 | 8 | 9 | 10 | 10 | 11 | 12 | 12 | 12 | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 14 | 15 | 15 | 15 | 15 | 15 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 18 |
+| Charge 3 Melee Splash Radius +% | 3 | 7 | 9 | 11 | 13 | 14 | 15 | 16 | 17 | 18 | 18 | 19 | 19 | 20 | 21 | 21 | 21 | 21 | 22 | 22 | 22 | 22 | 23 | 23 | 23 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 27 |
+| Charge 4 Melee Splash Radius +% | 4 | 9 | 12 | 15 | 17 | 19 | 20 | 21 | 23 | 24 | 24 | 25 | 26 | 27 | 28 | 28 | 28 | 28 | 29 | 29 | 30 | 30 | 31 | 31 | 31 | 32 | 32 | 32 | 32 | 32 | 32 | 32 | 32 | 32 | 32 | 33 | 33 | 33 | 33 | 33 | 33 | 34 | 34 | 34 | 34 | 34 | 34 | 34 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 36 |
+| Charge 5 Melee Splash Radius +% | 6 | 12 | 16 | 19 | 22 | 24 | 26 | 27 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 36 | 36 | 37 | 37 | 38 | 38 | 39 | 39 | 39 | 40 | 40 | 40 | 40 | 40 | 41 | 41 | 41 | 41 | 41 | 42 | 42 | 42 | 42 | 42 | 42 | 43 | 43 | 43 | 43 | 43 | 43 | 43 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 44 | 45 |
+|  | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| Charge 1 Attack Speed +% | 1 | 2 | 3 | 4 | 5 | 5 | 5 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 10 |
+| Charge 2 Attack Speed +% | 2 | 5 | 7 | 8 | 10 | 10 | 11 | 12 | 13 | 13 | 14 | 14 | 14 | 15 | 15 | 16 | 16 | 16 | 16 | 16 | 16 | 17 | 17 | 17 | 17 | 17 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 20 |
+| Charge 3 Attack Speed +% | 4 | 7 | 10 | 13 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 21 | 22 | 22 | 23 | 24 | 24 | 24 | 24 | 25 | 25 | 25 | 25 | 26 | 26 | 26 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 30 |
+| Charge 4 Attack Speed +% | 5 | 10 | 14 | 17 | 20 | 21 | 23 | 24 | 26 | 27 | 28 | 28 | 29 | 30 | 31 | 32 | 32 | 32 | 32 | 33 | 33 | 34 | 34 | 35 | 35 | 35 | 36 | 36 | 36 | 36 | 36 | 36 | 36 | 36 | 36 | 37 | 37 | 37 | 37 | 37 | 37 | 38 | 38 | 38 | 38 | 38 | 38 | 38 | 39 | 39 | 39 | 39 | 39 | 39 | 39 | 39 | 39 | 39 | 39 | 40 |
+| Charge 5 Attack Speed +% | 7 | 13 | 18 | 22 | 25 | 27 | 29 | 31 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 40 | 41 | 41 | 42 | 42 | 43 | 43 | 44 | 44 | 44 | 45 | 45 | 45 | 45 | 46 | 46 | 46 | 46 | 46 | 47 | 47 | 47 | 47 | 47 | 47 | 48 | 48 | 48 | 48 | 48 | 48 | 48 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 49 | 50 |
+|  | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| Charge 1 Movement Speed +% | 6 | 6 | 7 | 7 | 8 | 8 | 8 | 9 | 9 | 9 | 9 | 10 | 10 | 10 | 10 | 10 | 11 | 11 | 11 | 11 | 11 | 12 | 12 | 12 | 12 | 12 | 13 | 13 | 13 | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 15 | 15 | 15 | 15 | 15 | 16 | 16 | 16 | 16 | 16 | 17 | 17 | 17 | 17 | 17 | 18 | 18 | 18 | 18 | 18 | 19 | 19 | 19 | 19 |
+| Charge 2 Movement Speed +% | 12 | 13 | 14 | 15 | 16 | 16 | 17 | 18 | 18 | 19 | 19 | 20 | 20 | 20 | 21 | 21 | 22 | 22 | 22 | 23 | 23 | 24 | 24 | 24 | 25 | 25 | 26 | 26 | 26 | 27 | 27 | 28 | 28 | 28 | 29 | 29 | 30 | 30 | 30 | 31 | 31 | 32 | 32 | 32 | 33 | 33 | 34 | 34 | 34 | 35 | 35 | 36 | 36 | 36 | 37 | 37 | 38 | 38 | 38 | 39 |
+| Charge 3 Movement Speed +% | 19 | 20 | 21 | 22 | 24 | 25 | 26 | 27 | 28 | 28 | 29 | 30 | 30 | 31 | 31 | 32 | 33 | 33 | 34 | 34 | 35 | 36 | 36 | 37 | 37 | 38 | 39 | 39 | 40 | 40 | 41 | 42 | 42 | 43 | 43 | 44 | 45 | 45 | 46 | 46 | 47 | 48 | 48 | 49 | 49 | 50 | 51 | 51 | 52 | 52 | 53 | 54 | 54 | 55 | 55 | 56 | 57 | 57 | 58 | 58 |
+| Charge 4 Movement Speed +% | 25 | 27 | 28 | 30 | 32 | 33 | 35 | 36 | 37 | 38 | 39 | 40 | 40 | 41 | 42 | 43 | 44 | 44 | 45 | 46 | 47 | 48 | 48 | 49 | 50 | 51 | 52 | 52 | 53 | 54 | 55 | 56 | 56 | 57 | 58 | 59 | 60 | 60 | 61 | 62 | 63 | 64 | 64 | 65 | 66 | 67 | 68 | 68 | 69 | 70 | 71 | 72 | 72 | 73 | 74 | 75 | 76 | 76 | 77 | 78 |
+| Charge 5 Movement Speed +% | 32 | 34 | 36 | 38 | 40 | 42 | 44 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 |
+
+**Frenzy Receives Bonuses From:**
+
+* Double Swing: +20% Damage per Level
+* Stun: +20% Damage per Level
+
+Changelog
+
+|  |
+| --- |
+| **Season 13:**   * Melee splash bonus now only applies to frenzy itself * Changed frenzy to have a static 5 stacks max at all levels * +1 second duration increased per base level increased to +2   **Season 11:**   * Duration increased from 1 second per 2 base points to 1 per base point * Base enhanced damage bonus increased from +20% to +25% * +20% enhanced damage per level increased to +25%   **Season 10:**   * Double Swing synergy increased from +15% to +20% * Stun synergy increased from +15% to +20% * Attack Rating bonus per level increased from +10% to +12% * Base Attack Rating bonus increased from +20% to +30%   **Season 9:**   * Enhanced damage per level increased from 18% to 20% * Added +1 second duration for every 2 base points   **Season 7:**   * Synergies increased from 14% to 15%   **Season 5:**   * Frenzy synergies increased from 10% to 14% * Frenzy damage per level increased from 16% to 18% * Frenzy level 1 damage bonus increased from 14% to 20%   **Season 4:**   * Frenzy level 1 damage decreased from 15% to 14% * Frenzy increased from 10% damage per level to 16% * Frenzy synergies increased from 6% per level to 10% * Frenzy move speed tooltip now shows the proper values * Frenzy now gains increased splash radius per charge (melee splash has a base radius of 5, so the radius gains +1 at increments of 20%) * Frenzy now has a mana cost of 1 at all levels * Frenzy duration reduced from 10 seconds + 1 second per level (caps at 28 seconds) to 15 seconds at all levels   **Season 3:**   * Frenzy is now a level 6 skill and has swapped places with double swing on the skill tree * prerequisites increased from 0 to 1 (now also requires Double Swing) * Frenzy mana cost now increases by 0.25 per level * Frenzy's attack rating per level reduced from 18% to 10%   **Season 2:**   * synergies increased from 4% to 6%   **Season 1:**   * moved in the skill tree, requires level 1 (was 24) * prerequisites reduced from 3 to 0 (no longer requires Bash, Double Swing, Double Throw) * Duration increased to 9 seconds + 1 per level (was just 6) * Movement speed reduced, gains 2% velocity per level until level 8, 1% per level after that * bonus attack rating changed to 20% + 18% per level (was 100% + 7%) * damage changed to 15% + 10% per level (was 90% + 9%) * synergy for Berserk removed * now has Stun as a synergy instead of Taunt * synergies are now 4% (was 8%)   **Vanilla Info** |
+
+## Stun
+
+* **Description:** Stuns your target for a short time and increases your attack rating
+* **Required Level:** 6
+* **Required Skills:** Bash [1]
+
+* **Adds 25% Weapon Damage to Skill Damage**
+* **Stun Radius**: 3.33 Yards
+* **Mana Cost**: 2
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Physical Damage (min) | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 11 | 13 | 15 | 17 | 19 | 21 | 23 | 25 | 28 | 31 | 34 | 37 | 40 | 43 | 47 | 51 | 55 | 59 | 63 | 67 | 72 | 77 | 82 | 87 | 92 | 97 | 102 | 107 | 112 | 117 | 122 | 127 | 132 | 137 | 142 | 147 | 152 | 157 | 162 | 167 | 172 | 177 | 182 | 187 | 192 | 197 | 202 | 207 | 212 | 217 | 222 | 227 |
+| Physical Damage (max) | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 21 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 50 | 54 | 58 | 62 | 66 | 71 | 76 | 81 | 86 | 91 | 96 | 102 | 108 | 114 | 120 | 126 | 132 | 138 | 144 | 150 | 156 | 162 | 168 | 174 | 180 | 186 | 192 | 198 | 204 | 210 | 216 | 222 | 228 | 234 | 240 | 246 | 252 | 258 | 264 | 270 | 276 | 282 | 288 |
+| Attack Rating +% | 55 | 70 | 85 | 100 | 115 | 130 | 145 | 160 | 175 | 190 | 205 | 220 | 235 | 250 | 265 | 280 | 295 | 310 | 325 | 340 | 355 | 370 | 385 | 400 | 415 | 430 | 445 | 460 | 475 | 490 | 505 | 520 | 535 | 550 | 565 | 580 | 595 | 610 | 625 | 640 | 655 | 670 | 685 | 700 | 715 | 730 | 745 | 760 | 775 | 790 | 805 | 820 | 835 | 850 | 865 | 880 | 895 | 910 | 925 | 940 |
+| Stun Length (seconds) | 1 | 1.16 | 1.32 | 1.48 | 1.64 | 1.8 | 1.96 | 2.12 | 2.28 | 2.44 | 2.6 | 2.76 | 2.92 | 3.08 | 3.24 | 3.4 | 3.48 | 3.56 | 3.64 | 3.72 | 3.8 | 3.88 | 3.96 | 4.04 | 4.12 | 4.2 | 4.28 | 4.36 | 4.44 | 4.52 | 4.6 | 4.68 | 4.76 | 4.84 | 4.92 | 5 | 5.08 | 5.16 | 5.24 | 5.32 | 5.4 | 5.48 | 5.56 | 5.64 | 5.72 | 5.8 | 5.88 | 5.96 | 6.04 | 6.12 | 6.2 | 6.28 | 6.36 | 6.44 | 6.52 | 6.6 | 6.68 | 6.76 | 6.84 | 6.92 |
+
+**Stun Receives Bonuses From:**
+
+* Concentrate: +10% Attack Rating per Level
+
+Changelog
+
+|  |
+| --- |
+| **Season 5:**   * Stun level 1-16 duration scaling increased by 100% * Stun now deals ¼ weapon damage from 100% * Stun now properly targets monster without name locking * Stun can no longer be used in wolf form   **Season 4:**   * Stun has been reworked and now stuns in an area of effect   **Season 1:**   * moved in the skill tree, requires level 6 (was 12) * duration increased   **Vanilla Info** |
+
+## Concentrate
+
+* **Description:** Attack that is not interruptible and improves attack and defense rating and converts physical damage to magic damage
+* **Required Level:** 12
+* **Required Skills:** Double Swing [1]
+
+* **Melee Splash Radius**: +20%
+* **Mana Cost**: 2
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 80 | 105 | 130 | 155 | 180 | 205 | 230 | 255 | 280 | 305 | 330 | 355 | 380 | 405 | 430 | 455 | 480 | 505 | 530 | 555 | 580 | 605 | 630 | 655 | 680 | 705 | 730 | 755 | 780 | 805 | 830 | 855 | 880 | 905 | 930 | 955 | 980 | 1005 | 1030 | 1055 | 1080 | 1105 | 1130 | 1155 | 1180 | 1205 | 1230 | 1255 | 1280 | 1305 | 1330 | 1355 | 1380 | 1405 | 1430 | 1455 | 1480 | 1505 | 1530 | 1555 |
+| Attack Rating +% | 40 | 60 | 80 | 100 | 120 | 140 | 160 | 180 | 200 | 220 | 240 | 260 | 280 | 300 | 320 | 340 | 360 | 380 | 400 | 420 | 440 | 460 | 480 | 500 | 520 | 540 | 560 | 580 | 600 | 620 | 640 | 660 | 680 | 700 | 720 | 740 | 760 | 780 | 800 | 820 | 840 | 860 | 880 | 900 | 920 | 940 | 960 | 980 | 1000 | 1020 | 1040 | 1060 | 1080 | 1100 | 1120 | 1140 | 1160 | 1180 | 1200 | 1220 |
+| Defense +% | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 | 65 | 70 | 75 | 80 | 85 | 90 | 95 | 100 | 105 | 110 | 115 | 120 | 125 | 130 | 135 | 140 | 145 | 150 | 155 | 160 | 165 | 170 | 175 | 180 | 185 | 190 | 195 | 200 | 205 | 210 | 215 | 220 | 225 | 230 | 235 | 240 | 245 | 250 | 255 | 260 | 265 | 270 | 275 | 280 | 285 | 290 | 295 | 300 | 305 | 310 | 315 |
+
+| Hard Level | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Physical Damage Converted to Magic % | 30 | 32 | 34 | 36 | 38 | 40 | 42 | 44 | 46 | 48 | 50 | 52 | 54 | 56 | 58 | 60 | 62 | 64 | 66 | 68 | 70 |
+
+While Concentrate is tagged as a Magic Skill, its Magic Damage is indirect (converted from physical weapon damage) and thus does not benefit from +% Magic Skill Damage/Mastery.
+
+**Concentrate Receives Bonuses From:**
+
+* Bash: +25% Damage per Level
+* Battle Command: +25% Damage per Level
+
+Changelog
+
+|  |
+| --- |
+| **Season 14:**   * Now converts it’s splash damage to magic damage   **Season 13:**   * Now has +20% increased melee splash radius   **Season 10:**   * Attack Rating per level bonus increased from +15% to +20% * Bash synergy increased from +20% to +25% * Battle Command synergy increased from +20% to +25%   **Season 9:**   * Enhanced damage per level increased from 20% to 25%   **Season 8:**   * Synergies increased from 18% to 20%   **Season 7:**   * Synergies increased from 15% to 18%   **Season 6:**   * Concentrate now splashes its converted magic damage * Concentrate enhanced damage per level increased from 16% to 20% * Concentrate synergies increased from 12% to 15% * Concentrate +2% magic damage conversation bash synergy has been removed * Concentrate defense bonus increased from +4% per level to +5% * Concentrate attack rating bonus per level increased from 12% to 15%   **Season 5:**   * Concentrates damage per level increased from 14% to 16% * Concentrates bash synergy increased from 8% to 12%   **Season 4:**   * Concentrate damage per level increased from 6% per level to 14% * Concentrate's battle command damage per level synergy increased from 6% per level to 12% * Concentrate's bash magic damage synergy increased from 1% per level to 2% * Concentrate's bash damage synergy increased from 6% per level to 8%   **Season 3:**   * prerequisites changed (now requires Double Swing instead of Frenzy) * Concentrate's base attack rating reduced from 180% to 40% * Concentrate's attack rating per level increased from 10% to 12%   **Season 1:**   * moved in the skill tree, requires level 12 (was 18) * prerequisites reduced from 2 to 1 (no longer requires Bash or Stun, now requires Frenzy) * Conversion of physical damage to magic damage starts at 30% (was 0%) and now also gains +2% per hard point * Defense bonus is now 20% + 4% per level (was 100% + 10%) * bonus attack rating now starts at 180% (was 60%) * damage scaling increased to +6% per level (was +5%) * synergy for Berserk (bonus magic damage) changed to Bash * synergy for Battle Orders changed to Battle Command * damage synergies are now 6% (was 5%/10%)   **Vanilla Info** |
+
+## Double Throw
+
+* **Description:** Allows you to throw two different throwing weapons at the same time. Weapons bounce to nearby enemies
+* **Required Level:** 12
+* **Required Skills:** Double Swing [1], Frenzy [6]
+
+* **Bounce Range**: 10 Yards
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 45 | 53 | 61 | 69 | 77 | 85 | 93 | 101 | 109 | 117 | 125 | 133 | 141 | 149 | 157 | 165 | 173 | 181 | 189 | 197 | 205 | 213 | 221 | 229 | 237 | 245 | 253 | 261 | 269 | 277 | 285 | 293 | 301 | 309 | 317 | 325 | 333 | 341 | 349 | 357 | 365 | 373 | 381 | 389 | 397 | 405 | 413 | 421 | 429 | 437 | 445 | 453 | 461 | 469 | 477 | 485 | 493 | 501 | 509 | 517 |
+| Attack Rating +% | 35 | 50 | 65 | 80 | 95 | 110 | 125 | 140 | 155 | 170 | 185 | 200 | 215 | 230 | 245 | 260 | 275 | 290 | 305 | 320 | 335 | 350 | 365 | 380 | 395 | 410 | 425 | 440 | 455 | 470 | 485 | 500 | 515 | 530 | 545 | 560 | 575 | 590 | 605 | 620 | 635 | 650 | 665 | 680 | 695 | 710 | 725 | 740 | 755 | 770 | 785 | 800 | 815 | 830 | 845 | 860 | 875 | 890 | 905 | 920 |
+| Number of Bounces | 3 | 3 | 4 | 4 | 4 | 5 | 5 | 5 | 6 | 6 | 6 | 7 | 7 | 7 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+| Mana Cost | 1.5 | 1.75 | 2 | 2.25 | 2.5 | 2.75 | 3 | 3.25 | 3.5 | 3.75 | 4 | 4.25 | 4.5 | 4.75 | 5 | 5.25 | 5.5 | 5.75 | 6 | 6.25 | 6.5 | 6.75 | 7 | 7.25 | 7.5 | 7.75 | 8 | 8.25 | 8.5 | 8.75 | 9 | 9.25 | 9.5 | 9.75 | 10 | 10.25 | 10.5 | 10.75 | 11 | 11.25 | 11.5 | 11.75 | 12 | 12.25 | 12.5 | 12.75 | 13 | 13.25 | 13.5 | 13.75 | 14 | 14.25 | 14.5 | 14.75 | 15 | 15.25 | 15.5 | 15.75 | 16 | 16.25 |
+
+Double Throw’s bounces recalculate damage using the weapon selected by your current attack-animation state, so they can switch weapons mid-chain instead of staying tied to the original throw. The main hand generally supplies bounce damage when you’re no longer attacking
+
+**Double Throw Receives Bonuses From:**
+
+* Double Swing: +6% Damage per Level
+* Frenzy: +6% Damage per level
+
+Changelog
+
+|  |
+| --- |
+| **Season 14:**   * Fixed incorrect mana costs displayed in the tooltips   **Season 11:**   * Maximum bounce count increased from 7 to 8   **Season 8:**   * Increased the max number of bounces from 5 to 7   **Season 6:**   * Double throw now has frenzy as a 6% damage synergy   **Season 5:**   * Double throw damage per level increased from 6% to 8% * Double throw synergy damage per level increased from 5% to 6%   **Season 4:**   * Double Throw reduced from 8 maximum bounces to 5 * Double Throw initial hit bonus removed * Double Throw bounce range reduced by 25%   **Season 3:**   * Double throw damage per level reduced from 12% to 6% * Double throw synergy reduced from 8% to 5% * Double throw's starting damage bonus reduced from 55% to 45% * Double throw attack rating per level reduced from 15% to 10% * Double throw's base attack rating reduced from 175% to 35%   **Season 2:**   * now properly displays its damage in the character screen   **Season 1:**   * prerequisites changed (now requires Frenzy instead of Bash) * Now bounces between targets - 3 bounces + 1 bounce per 3 levels up to 8 total bounces * Not affected by pierce * bonus attack rating increased to 175% + 15% per level (was 20% + 10%) * now also gains bonus damage 55% + 12% per level * mana cost now scales per level (was just 1)   **Vanilla Info** |
+
+## Leap
+
+* **Description:** Leaps away from danger or into the fray
+* **Required Level:** 12
+* **Required Skills:** Bash [1], Stun [6]
+
+* **Mana Cost**: 5
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Leap Distance (yards) | 15.33 | 16.66 | 18 | 18.66 | 20 | 20.66 | 20.66 | 21.33 | 22 | 22 | 22.66 | 22.66 | 23.33 | 23.33 | 23.33 | 24 | 24 | 24 | 24 | 24 | 24.66 | 24.66 | 24.66 | 24.66 | 24.66 | 24.66 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 25.33 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26.66 |
+
+| Hard Level | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Knockback Radius (yards) | 4.66 | 5.33 | 6 | 6.66 | 7.33 | 8 | 8.66 | 9.33 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
+
+Changelog
+
+|  |
+| --- |
+| **Season 5:**   * Leap mana cost reduced from 20 to 5 * Leap range increased from a diminishing return scaling of 10-30 to 20-40 * Leap travel speed increased by 33%   **Season 3:**   * Leap now starts at maximum leap speed * Leap no longer gains leap speed per level * Leap mana cost increased from 8 to 20   **Season 1:**   * moved in the skill tree, requires level 12 (was 6) * prerequisites increased from 0 to 2 (now requires Bash, Stun) * leap distance increased * Hard points increase the speed of the leap * knockback radius is now only increased with hard points up to 10 yards (was 2.66 + 0.66 per level)   **Vanilla Info** |
+
+## Split Throw
+
+* **Description:** Splits your throwing weapon, creating projectiles that return to you
+* **Required Level:** 18
+* **Required Skills:** Double Swing [1], Frenzy [6], Double Throw [12], Concentrate [12]
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 80 | 95 | 110 | 125 | 140 | 155 | 170 | 185 | 200 | 215 | 230 | 245 | 260 | 275 | 290 | 305 | 320 | 335 | 350 | 365 | 380 | 395 | 410 | 425 | 440 | 455 | 470 | 485 | 500 | 515 | 530 | 545 | 560 | 575 | 590 | 605 | 620 | 635 | 650 | 665 | 680 | 695 | 710 | 725 | 740 | 755 | 770 | 785 | 800 | 815 | 830 | 845 | 860 | 875 | 890 | 905 | 920 | 935 | 950 | 965 |
+| Attack Rating +% | 40 | 55 | 70 | 85 | 100 | 115 | 130 | 145 | 160 | 175 | 190 | 205 | 220 | 235 | 250 | 265 | 280 | 295 | 310 | 325 | 340 | 355 | 370 | 385 | 400 | 415 | 430 | 445 | 460 | 475 | 490 | 505 | 520 | 535 | 550 | 565 | 580 | 595 | 610 | 625 | 640 | 655 | 670 | 685 | 700 | 715 | 730 | 745 | 760 | 775 | 790 | 805 | 820 | 835 | 850 | 865 | 880 | 895 | 910 | 925 |
+| Number of Projectiles | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
+| Mana Cost | 1.5 | 1.75 | 2 | 2.25 | 2.5 | 2.75 | 3 | 3.25 | 3.5 | 3.75 | 4 | 4.25 | 4.5 | 4.75 | 5 | 5.25 | 5.5 | 5.75 | 6 | 6.25 | 6.5 | 6.75 | 7 | 7.25 | 7.5 | 7.75 | 8 | 8.25 | 8.5 | 8.75 | 9 | 9.25 | 9.5 | 9.75 | 10 | 10.25 | 10.5 | 10.75 | 11 | 11.25 | 11.5 | 11.75 | 12 | 12.25 | 12.5 | 12.75 | 13 | 13.25 | 13.5 | 13.75 | 14 | 14.25 | 14.5 | 14.75 | 15 | 15.25 | 15.5 | 15.75 | 16 | 16.25 |
+
+Outgoing projectiles do full damage but cannot hit a target multiple times (commonly called "shotgunning"). Returning projectiles do 30% damage but *can* hit a target multiple times.
+
+**Split Throw Receives Bonuses From:**
+
+* Concentrate: +12% Damage per Level
+* Increased Speed: +12% Damage per level
+
+Changelog
+
+|  |
+| --- |
+| **Season 14:**   * Fixed incorrect mana costs displayed in the tooltips   **Season 13:**   * Added a new ability “Split Throw” * Throws your main hand throwing weapon splitting it into multiple projectiles which return to you after reaching their max distance (returning projectiles will always pierce) * Returning projectiles can shotgun (Initial outgoing projectiles cannot) * Gains an additional projectile every 5 levels (capping at 7 projectiles) |
+
+## Leap Attack
+
+* **Description:** Leaps to and attacks enemies in a radius upon landing
+* **Required Level:** 24
+* **Required Skills:** Bash [1], Double Swing [1], Stun [6], Leap [12], Concentrate [12]
+
+* **Minimum Leap Distance**: 4 Yards
+* **Damage Radius**: 5.33 Yards
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 80 | 98 | 116 | 134 | 152 | 170 | 188 | 206 | 224 | 242 | 260 | 278 | 296 | 314 | 332 | 350 | 368 | 386 | 404 | 422 | 440 | 458 | 476 | 494 | 512 | 530 | 548 | 566 | 584 | 602 | 620 | 638 | 656 | 674 | 692 | 710 | 728 | 746 | 764 | 782 | 800 | 818 | 836 | 854 | 872 | 890 | 908 | 926 | 944 | 962 | 980 | 998 | 1016 | 1034 | 1052 | 1070 | 1088 | 1106 | 1124 | 1142 |
+| Attack Rating +% | 30 | 45 | 60 | 75 | 90 | 105 | 120 | 135 | 150 | 165 | 180 | 195 | 210 | 225 | 240 | 255 | 270 | 285 | 300 | 315 | 330 | 345 | 360 | 375 | 390 | 405 | 420 | 435 | 450 | 465 | 480 | 495 | 510 | 525 | 540 | 555 | 570 | 585 | 600 | 615 | 630 | 645 | 660 | 675 | 690 | 705 | 720 | 735 | 750 | 765 | 780 | 795 | 810 | 825 | 840 | 855 | 870 | 885 | 900 | 915 |
+| Mana Cost | 7 | 7.25 | 7.5 | 7.75 | 8 | 8.25 | 8.5 | 8.75 | 9 | 9.25 | 9.5 | 9.75 | 10 | 10.25 | 10.5 | 10.75 | 11 | 11.25 | 11.5 | 11.75 | 12 | 12.25 | 12.5 | 12.75 | 13 | 13.25 | 13.5 | 13.75 | 14 | 14.25 | 14.5 | 14.75 | 15 | 15.25 | 15.5 | 15.75 | 16 | 16.25 | 16.5 | 16.75 | 17 | 17.25 | 17.5 | 17.75 | 18 | 18.25 | 18.5 | 18.75 | 19 | 19.25 | 19.5 | 19.75 | 20 | 20.25 | 20.5 | 20.75 | 21 | 21.25 | 21.5 | 21.75 |
+
+**Leap Attack Receives Bonuses From:**
+
+* Leap: +14% Damage per Level
+* Bash: +14% Damage per Level
+
+Changelog
+
+|  |  |
+| --- | --- |
+|  | **Season 14:**   * Enhanced damage per level increased from +15% to +18% * Synergies increased from +10% to +14%   **Season 12:**   * Synergies increased from 8% to 10%. * Enhanced damage per level increased from 4% to 6%. *actually changed to 5%*   **Season 9:**   * Now uses attack rating * Now has a base attack rating of 30% * Now gains 15% attack rating per level   **Season 7:**   * Synergies reduced from 10% to 8% * Leap attack no longer uses durability * Leap attack aoe increased   **Season 6:**   * Leap attack synergies increased from 8% to 10% * Leap attack base enhanced damage bonus increased from 30% to 80% * Leap attack enhanced damage per level increased from 12% to 15%   **Season 4:**   * Leap Attack now uses durability * Leap Attack now rolls its damage on each monster instead of each leap * Leap Attack synergies increased from 6% to 8% * Leap Attack base enhanced damage bonus increased from 10% to 30%   **Season 3:**   * prerequisites changed (now requires Double Swing instead of Frenzy) * Leap attack aoe increased by roughly 16% * Leap attack now starts at maximum leap speed * Leap attack no longer gains leap speed per level * Leap attack synergies reduced from 10% to 6% * Leap attack damage per level increased from 10% to 12%   **Season 2:**   * synergies increased from 6% to 10%   **Season 1:**   * moved in the skill tree, requires level 24 (was 18) * prerequisites increased from 1 to 5 (now also requires Bash, Stun, Concentrate, Frenzy) * Hard points increase the speed of the leap * Now deals damage in an area instead of attacking a single target * damage bonus is now +10% per level (was 100% + 30% per level) * can now leech * no longer uses attack rating * mana cost now starts lower and scales per level (was just 9) * now has Bash as an additional synergy * synergies are now 6% (was 10%)   **Vanilla Info** |
+
+## Berserk
+
+* **Description:** A powerful but reckless attack that increases damage and attack rating but decreases defense rating and physical damage resistance. Requires you to equip two weapons
+* **Required Level:** 24
+* **Required Skills:** Double Swing [1], Concentrate [12]
+
+* **Melee Splash Radius**: +20%
+* **Defense Penalty**: -25%
+* **Penalties Duration**: 0.52 Seconds (13 frames)
+* **Mana Cost**: 4
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 150 | 170 | 190 | 210 | 230 | 250 | 270 | 290 | 310 | 330 | 350 | 370 | 390 | 410 | 430 | 450 | 470 | 490 | 510 | 530 | 550 | 570 | 590 | 610 | 630 | 650 | 670 | 690 | 710 | 730 | 750 | 770 | 790 | 810 | 830 | 850 | 870 | 890 | 910 | 930 | 950 | 970 | 990 | 1010 | 1030 | 1050 | 1070 | 1090 | 1110 | 1130 | 1150 | 1170 | 1190 | 1210 | 1230 | 1250 | 1270 | 1290 | 1310 | 1330 |
+| Physical Resistance Pierce % | -5 | -6 | -7 | -8 | -9 | -10 | -11 | -12 | -13 | -14 | -15 | -16 | -17 | -18 | -19 | -20 | -21 | -22 | -23 | -24 | -25 | -26 | -27 | -28 | -29 | -30 | -31 | -32 | -33 | -34 | -35 | -36 | -37 | -38 | -39 | -40 | -41 | -42 | -43 | -44 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 | -45 |
+| Attack Rating +% | 60 | 68 | 76 | 84 | 92 | 100 | 108 | 116 | 124 | 132 | 140 | 148 | 156 | 164 | 172 | 180 | 188 | 196 | 204 | 212 | 220 | 228 | 236 | 244 | 252 | 260 | 268 | 276 | 284 | 292 | 300 | 308 | 316 | 324 | 332 | 340 | 348 | 356 | 364 | 372 | 380 | 388 | 396 | 404 | 412 | 420 | 428 | 436 | 444 | 452 | 460 | 468 | 476 | 484 | 492 | 500 | 508 | 516 | 524 | 532 |
+| Physical Resistance Penalty % | -5 | -6 | -7 | -8 | -9 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 | -10 |
+
+Berserk does not break Physical Immunity. See Reducing Resistances for more information.
+
+**Berserk Receives Bonuses From:**
+
+* Taunt: +12% Damage per Level
+* Combat Reflexes: +12% Damage per Level
+
+Changelog
+
+|  |
+| --- |
+| **Season 13:**   * Now has +20% increased melee splash radius   **Season 10:**   * -% Physical Damage Reduction penalty while berserking now caps at -10% from -20% * -% Defense penalty reduced from -100% to -25% * Enhanced Damage per level increased from +18% to +20%   **Season 9:**   * Enhanced damage per level increased from 15% to 18% * Synergies increased from 10% to 12%   **Season 8:**   * Enemy physical resistance penetration cap increased from -30% to -45%   **Season 5:**   * Berserk now caps at 30% physical resistance penetration * Berserk physical resistance penetration per level reduced from 2% to 1%   **Season 4:**   * Berserk increased from 10% per level to 15% * Berserk synergies increased from 8% to 10% * Berserk is now uninterruptible * Berserks -phys debuff (on the barbarian) has been reduced to cap at a maximum of 20% from 30% (this is a buff)   **Season 3:**   * prerequisites changed (now requires Double Swing instead of Frenzy) * Berserk now uses frenzy animation and requires two weapons * Berserk now applies its physical resistance penetration modifier to its splash damage * Berserk's attack rating per level reduced from 12% to 8% * Berserk's starting attack rating reduced from 240% to 60%   **Season 1:**   * moved in the skill tree, requires level 24 (was 30) * prerequisites reduced from 3 to 2 (no longer requires Bash or Stun, now requires Frenzy) * Reduces player's physical resistance instead of defense, duration is now always 0.5 seconds * bonus attack rating is now 240% + 12% per level (was 100% + 15%) * Now deals physical damage instead of magic damage, damage bonus is now +10% per level (was +15%) * Now also penetrates physical resistance * synergies changed from Howl & Shout to Taunt & Combat Reflexes * synergies are now 8% (was 10%)   **Vanilla Info** |
+
+## Whirlwind
+
+* **Description:** A whirling dance of death that cuts a path through the legions of your enemies
+* **Required Level:** 30
+* **Required Skills:** Double Swing [1], Concentrate [12], Berserk [24]
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage +% | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 | 65 | 70 | 75 | 80 | 85 | 90 | 95 | 100 | 105 | 110 | 115 | 120 | 125 | 130 | 135 | 140 | 145 | 150 | 155 | 160 | 165 | 170 | 175 | 180 | 185 | 190 | 195 | 200 | 205 | 210 | 215 | 220 | 225 | 230 | 235 | 240 | 245 | 250 | 255 | 260 | 265 | 270 | 275 | 280 | 285 | 290 | 295 | 300 | 305 | 310 | 315 |
+| Attack Rating +% | 90 | 96 | 102 | 108 | 114 | 120 | 126 | 132 | 138 | 144 | 150 | 156 | 162 | 168 | 174 | 180 | 186 | 192 | 198 | 204 | 210 | 216 | 222 | 228 | 234 | 240 | 246 | 252 | 258 | 264 | 270 | 276 | 282 | 288 | 294 | 300 | 306 | 312 | 318 | 324 | 330 | 336 | 342 | 348 | 354 | 360 | 366 | 372 | 378 | 384 | 390 | 396 | 402 | 408 | 414 | 420 | 426 | 432 | 438 | 444 |
+| Whirlwind Velocity +% | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40 | 42 | 44 | 46 | 48 | 50 | 52 | 54 | 56 | 58 | 60 | 62 | 64 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 | 65 |
+| Mana Cost | 12.5 | 13 | 13.5 | 14 | 14.5 | 15 | 15.5 | 16 | 16.5 | 17 | 17.5 | 18 | 18.5 | 19 | 19.5 | 20 | 20.5 | 21 | 21.5 | 22 | 22.5 | 23 | 23.5 | 24 | 24.5 | 25 | 25.5 | 26 | 26.5 | 27 | 27.5 | 28 | 28.5 | 29 | 29.5 | 30 | 30.5 | 31 | 31.5 | 32 | 32.5 | 33 | 33.5 | 34 | 34.5 | 35 | 35.5 | 36 | 36.5 | 37 | 37.5 | 38 | 38.5 | 39 | 39.5 | 40 | 40.5 | 41 | 41.5 | 42 |
+
+Whirlwind hits once every 0.24 seconds (6 frames) when using a single weapon or twice every 0.24 seconds when dual-wielding.
+
+Changelog
+
+|  |
+| --- |
+| **Season 14:**   * Base enhanced damage reduced from 40% to 20% * Enhanced damage per level reduced from 6% to 5% * Two handed attack frame speed reduced from 5 to 6 to match one handed attack frames   **Season 12:**   * Base enhanced damage bonus increased from +30% to +40% * Enhanced damage per level increased from 4% to 6%   **Season 10:**   * Fixed a bug that was causing Whirlwind's range to cap at a range adder of 2 * Changed Whirlwind to prioritize targeting the closest enemy   **Season 5:**   * Whirlwind no longer attempts to do a normal attack when out of mana * Whirlwind no longer attacks in place during a namelock and will now whirlwind back and forth through the monster * Whirlwind damage per level reduced from 5% to 4% * Whirlwind base enhanced damage bonus reduced from 35% to 30% * Whirlwind now attacks 20% slower when dual wielding (6 frames during dual wielding compared to 5 when using a two handed weapon)   **Season 4:**   * When dual wielding Whirlwind now swings with both weapons each attack * Whirlwind enhanced damage per level increased from 4% per level to 5% * Whirlwind starting damage and attack bonuses increased by 10%   **Season 3:**   * prerequisites changed (now requires Double Swing instead of Frenzy) * Whirlwinds base attack rating reduced from 240% to 80% * Whirlwinds attack rating per level increased from 5% to 6%   **Season 2:**   * has been reworked to have melee splash and to use proc effects, but now attacks at 5 frames fixed instead of 4 and now attacks one target per attack instead of two (it is now much stronger for AoE clearing)   + For clarity: Whirlwind works the same as it did in LoD, but the speed of which it will determine its hit checks is now once every 5 frames across the board (rendering IAS useless for Whirlwind). For dual-wielding Whirlwind, the first 5 frame check will attack with the primary weapon, and every 5 frames afterward the weapon used to attack will alternate, as a result of the "one target per attack" change. This indicates that dual-wielding Whirlwind will have large redundancy, as you can only ever attack with one weapon at a time. * Enhanced Damage bonus at Level 1 reduced from +50% to +25% * Enhanced Damage bonus per level has reduced from +6% to +4%   **Season 1:**   * moved in the skill tree * prerequisites reduced from 5 to 3 (no longer requires Bash, Stun, Leap, Leap Attack, now requires Frenzy, Berserk) * Movement speed increased by character's FRW speed * Now also scales velocity at 4% per level * bonus attack rating now starts at 240% (was 0%) * damage bonus increased to 50% + 6% per level (was -50% + 8%) * Will not apply splash damage from melee weapons   **Vanilla Info** |
